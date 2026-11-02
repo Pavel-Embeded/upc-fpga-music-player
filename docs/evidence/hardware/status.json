@@ -15,5 +15,23 @@
   "system_reboot_required": true,
   "flash_programmed": false,
   "audio_recording": "16 seconds analyzed locally; no reliable melody or loop identification",
-  "scope_note": "Earlier DONE and full SRAM readback passes belong to the earlier digit-polarity diagnostic, not the latest mixed-color image"
+  "scope_note": "Earlier DONE and full SRAM readback passes belong to the earlier digit-polarity diagnostic, not the latest mixed-color image",
+  "flash_verified": false,
+  "flash_reload_verified": false,
+  "power_cycle_test": "not performed",
+  "last_boot_time_observed": "2026-11-02T23:26:42.5+08:00",
+  "flash_attempt": {
+    "date": "2026-11-03",
+    "result": "blocked during device identification; no Flash erase/write commands sent",
+    "cable": "0:Unknown cable",
+    "error": "USB device open error",
+    "program_begin_marker_present": false,
+    "stdout_log": "docs/evidence/hardware/flash_preflight_20261103.stdout.log"
+  },
+  "programming_script_checks": {
+    "tcl_mock_checks": 11,
+    "tcl_mock_result": "PASS; no USB access",
+    "native_Flash_entry": "attempted; device identification failed before programming",
+    "full_Flash_workflow_on_this_board": "not completed"
+  }
 }

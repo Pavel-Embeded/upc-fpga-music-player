@@ -1,5 +1,5 @@
 param(
-    [ValidateSet('Program','Verify','Status')][string]$Operation = 'Program',
+    [ValidateSet('Program','Verify','Status','Flash','VerifyFlash','Refresh')][string]$Operation = 'Program',
     [string]$BwExecutable = 'D:\Anlogic\TD_6.2.1_Engineer_6.2.168.116\bin\bw_commands_prompt.exe',
     [ValidateRange(0,15)][int]$Cable = 0,
     [ValidateRange(30,300)][int]$TimeoutSeconds = 90,
@@ -10,7 +10,11 @@ $Operation = switch ($Operation.ToLowerInvariant()) {
     'program' { 'Program' }
     'verify' { 'Verify' }
     'status' { 'Status' }
+    'flash' { 'Flash' }
+    'verifyflash' { 'VerifyFlash' }
+    'refresh' { 'Refresh' }
 }
+if ($Operation -eq 'Flash' -and -not $PSBoundParameters.ContainsKey('TimeoutSeconds')) { $TimeoutSeconds = 300 }
 $repoDir = Split-Path -Parent $PSScriptRoot
 $required = @('release\student_music_top.bit','release\student_music_top.bmk',
               'tools\check_done_eg4x20.svf','project\program_board.tcl')
@@ -46,7 +50,7 @@ try {
     New-Item -ItemType Directory -Force -Path $logDir | Out-Null
     $stdout = Join-Path $logDir ($Operation.ToLowerInvariant() + '.stdout.log')
     $stderr = Join-Path $logDir ($Operation.ToLowerInvariant() + '.stderr.log')
-    $scriptFile = Join-Path $repoDir 'project\program_board.tcl'
+    $scriptFile = (Join-Path $repoDir 'project\program_board.tcl').Replace('\','/')
     $process = Start-Process -FilePath $BwExecutable -ArgumentList @('"' + $scriptFile + '"') `
         -WorkingDirectory $repoDir -WindowStyle Hidden -RedirectStandardOutput $stdout `
         -RedirectStandardError $stderr -PassThru

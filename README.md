@@ -77,8 +77,18 @@
 
 M12 单路持续拉低及拉高两次对照测试，用户均反馈不亮。当前正式版本把 `STUDENT2_COLOR` 设为 `3'b011`，通过 P12、N12 合成第三组颜色；混色后的实物效果尚未确认，原第三路也未恢复。若课程要求三原色通道独立工作，需修好对应硬件，再将第三组恢复为 `3'b100`。
 
-最终混色版 SRAM 下载进度到达 100%，随后完整回读因 USB 读错中断，下载器变为 `Unknown cable`。设备重启返回 3010，提示需重启电脑；未执行整机重启。此前低位选版本通过的官方 IDCODE/DONE 校验不能当作最终混色版的校验结果。恢复下载器后仍需重新下载和核验。
+此前混色版 SRAM 下载进度到达 100%，完整回读随后因 USB 读错中断。此次 Flash 固化尝试仍在识别阶段报告 `Unknown cable` 和 USB open error，尚未进入 `FLASH_PROGRAM_BEGIN`，没有发送擦写命令，固化未完成。旧的 3010 重启要求仍未满足，系统最近启动时间为 2026-11-02 23:26:42。此前低位选版本的官方 IDCODE/DONE 通过也不能算作最终混色版通过。
 
-恢复后的下载、回读和状态检查命令见 [工具说明](docs/toolchain.md#下载与回读状态)。新增 `program_board.ps1` 已做文件和语法检查，当前尚未实际跑通整套硬件流程。
+用户完成系统重启并恢复下载器后，在仓库根目录检查连接，再固化：
+
+```powershell
+.\tools\program_board.ps1 -Operation Flash -CheckOnly
+.\tools\program_board.ps1 -Operation Status
+.\tools\program_board.ps1 -Operation Flash
+```
+
+`Flash` 依次写入、校验、从 Flash 重新加载并检查官方 IDCODE/DONE，默认超时 300 秒。`VerifyFlash` 和 `Refresh` 可分别校验和重新加载。完整用法见 [工具说明](docs/toolchain.md#下载与回读状态)。11项无USB模拟检查通过，检查操作顺序和失败立即停止；它不代表实板固化通过。Flash 重新加载也不能替代实际断电再上电的保持验证。
+
+若 Status 已识别 EG4X20，仅因空 Flash 等原因导致 DONE 未置位，仍可执行 Flash；遇到 `Unknown cable` 或 USB open error 时先恢复连接。
 
 音高、10 s 循环、混色效果及完整按键验收尚无可靠实板测量，不能记为硬件全通过。实板记录与软件验证分别列在 [验收表](docs/defense.md#实物验收记录)。班级、姓名、完整学号及课程报告模板仍待补齐。

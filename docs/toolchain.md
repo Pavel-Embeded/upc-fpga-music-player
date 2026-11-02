@@ -28,7 +28,7 @@
 
 默认工具路径为 `D:\Anlogic\TD_6.2.1_Engineer_6.2.168.116\bin\td_commands_prompt.exe`，其他位置可通过 `-TdExecutable` 指定。脚本依次运行 HDL 读取、RTL 综合、门级映射、布局、布线、静态时序分析和 bitstream 生成。`bitgen -gen_mask` 同时生成回读所需 `.bmk`。完整输出写入 `build/td_console.log`；正式 `.bit` 与配套 `.bmk` 位于 `release/`。
 
-旧版工具在中文路径中可能失败。两个 PowerShell 脚本会临时将当前仓库映射到空闲盘符，结束时取消映射，文件始终保存在原仓库。仿真脚本也会恢复原来的 TEMP 和 TMP 环境变量。
+旧版工具在中文路径中可能失败。仿真、构建和下载封装会临时将仓库映射到空闲盘符，文件仍保存在原目录。下载封装将 Windows 脚本路径转换为 Tcl 可用形式；进程正常结束后取消映射，超时且进程未退出时保留映射供排查。仿真脚本会恢复 TEMP 和 TMP 环境变量。
 
 ## 引脚与时序约束
 
@@ -67,20 +67,34 @@ TD 6.2.168116 完成综合、布局布线和 bitstream 生成后的结果如下�
 
 ## 下载与回读状态
 
-工具已识别 EG4X20，最终混色版 SRAM 下载进度到达 100%。首次回读曾缺少 mask，现已补齐同版 `.bmk`；本次完整回读随后因 USB 读错中断，下载器转为 `Unknown cable`。管理员设备重启返回 3010，表示需重启电脑，尚未执行整机重启。
+此前工具识别过 EG4X20，混色版 SRAM 下载进度到达 100%。完整回读曾缺少 mask，现已补齐同版 `.bmk`，但随后回读因 USB 读错中断。此次 Flash 尝试仍报 `Unknown cable`，器件ID读取报 USB open error，未输出 `FLASH_PROGRAM_BEGIN`，没有发送擦写命令，固化未完成。
 
-此前低位选版本的官方 SVF 校验通过 IDCODE 和 DONE 位检查，这项证据只属于该旧版本。最终混色版完整回读及 DONE 状态尚未确认。恢复下载器后需重新下载正式文件并核验。数字显示正常及 M12 不亮的结论来自用户观察；声音和 10 s 时长没有可靠实板测量。
+管理员设备重启曾返回 3010，要求重启电脑；系统最近启动时间仍为 2026-11-02 23:26:42，该要求尚未满足。此前低位选版本的官方 SVF 通过 IDCODE/DONE 检查，这项证据只属于旧版本。数字显示正常及 M12 不亮的结论来自用户观察；混色、声音和 10 s 时长仍无完整实板验收。
 
-恢复下载器后，可在仓库根目录使用以下命令：
+用户完成系统重启并恢复下载器后，在仓库根目录使用以下命令。先确认状态能识别 EG4X20，再执行 Flash：
 
 ```powershell
-.\tools\program_board.ps1 -CheckOnly
-.\tools\program_board.ps1 -Operation Program
-.\tools\program_board.ps1 -Operation Verify
+.\tools\program_board.ps1 -Operation Flash -CheckOnly
 .\tools\program_board.ps1 -Operation Status
+.\tools\program_board.ps1 -Operation Flash
 ```
 
-`CheckOnly` 检查文件与工具路径；`Program` 下载并检查官方状态；`Verify` 完整回读后检查状态；`Status` 只检查器件与官方 IDCODE/DONE。脚本记录操作日志并设置超时，`-BwExecutable` 可指定 BitWizard 路径。新增封装目前只完成文件及语法检查，USB 故障后尚未实际跑通整套流程。
+`CheckOnly` 仅检查文件和工具路径。六种实际操作如下，完成后均执行官方 IDCODE/DONE 检查：
+
+Status已识别EG4X20但仅DONE未置位时，仍可执行Flash，例如Flash尚为空的情况。Unknown cable或USB open error表示应先恢复连接。下表的VerifyFlash和Refresh是可单独使用的选项；Flash已包含这两个步骤，无需重复执行。
+
+| 操作 | 范围 |
+| --- | --- |
+| Program | 下载到 SRAM |
+| Verify | 完整 SRAM 回读 |
+| Status | 只检查器件与官方状态 |
+| Flash | `program_spi -v` 写入，再 `verify_spi` 校验，最后 `refresh` 重新加载 |
+| VerifyFlash | 校验已有 Flash 内容 |
+| Refresh | 从 Flash 重新加载 FPGA |
+
+Flash 默认超时 300 秒，其他操作默认 90 秒；可用 `-TimeoutSeconds` 调整，`-BwExecutable` 可指定 BitWizard 路径。Flash 流程完成应同时具备写入、校验、重新加载及最终状态成功记录；要确认断电保留，还需实际断电再上电观察。
+
+下载封装已通过11项无USB模拟检查，覆盖六种操作顺序、错误器件以及四个故障阶段立即停止。检查使用 tkinter 的纯 Tcl 解释器，不接触USB，可运行 `python tools/test_program_flow.py` 复现。结果见 `docs/evidence/hardware/program_flow_mock.json`；实际Flash失败日志为同目录的 `flash_preflight_20261103.stdout.log` 和 `.stderr.log`。这些模拟结果不能算作实板通过。
 
 ## 工具资料
 

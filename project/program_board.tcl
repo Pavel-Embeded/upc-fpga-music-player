@@ -14,6 +14,18 @@ if {[catch {
         download -bit $bit -mode jtag -cable $cable
     } elseif {$mode eq "Verify"} {
         download -bit $bit -mode x_rdbk -cable $cable
+    } elseif {$mode eq "Flash"} {
+        puts "FLASH_PROGRAM_BEGIN"
+        download -bit $bit -mode program_spi -v -cable $cable
+        puts "FLASH_PROGRAM_PASS"
+        download -bit $bit -mode verify_spi -cable $cable
+        puts "FLASH_VERIFY_PASS"
+        download -bit $bit -mode refresh -cable $cable
+        puts "FLASH_RELOAD_PASS"
+    } elseif {$mode eq "VerifyFlash"} {
+        download -bit $bit -mode verify_spi -cable $cable
+    } elseif {$mode eq "Refresh"} {
+        download -bit $bit -mode refresh -cable $cable
     } elseif {$mode ne "Status"} {
         error "Unsupported operation: $mode"
     }
