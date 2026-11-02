@@ -1,0 +1,64 @@
+RUN-1002 : start command "connect_cable -allink"
+RUN-1003 : finish command "connect_cable -allink" in  0.000005s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 23 MB, reserved memory is 9 MB, peak memory is 23 MB
+RUN-1002 : start command "list_cable"
+PRG-1000 : Connect device:
+0:EG4X20
+
+RUN-1003 : finish command "list_cable" in  0.138081s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 25 MB, reserved memory is 10 MB, peak memory is 25 MB
+RUN-1002 : start command "read_device_id -cable 0"
+EG4X20
+RUN-1003 : finish command "read_device_id -cable 0" in  0.085363s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 25 MB, reserved memory is 10 MB, peak memory is 25 MB
+CONNECTED_DEVICE: EG4X20
+RUN-1002 : start command "download -bit Y:/release/student_music_top.bit -mode jtag -cable 0"
+PRG-2014 : Chip validation success: EG4X20
+RUN-1002 : start command "bit_to_vec -chip EG4X20 -m jtag_burst -freq 3.000000 -bit Y:/release/student_music_top.bit"
+RUN-1003 : finish command "bit_to_vec -chip EG4X20 -m jtag_burst -freq 3.000000 -bit Y:/release/student_music_top.bit" in  0.088164s wall, 0.062500s user + 0.015625s system = 0.078125s CPU (88.6%)
+
+RUN-1004 : used memory is 45 MB, reserved memory is 31 MB, peak memory is 60 MB
+RUN-1002 : start command "program -cable 0 -mode svf -spd 8 -p"
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+RUN-1003 : finish command "program -cable 0 -mode svf -spd 8 -p" in  16.272302s wall, 0.062500s user + 0.015625s system = 0.078125s CPU (0.5%)
+
+RUN-1004 : used memory is 30 MB, reserved memory is 15 MB, peak memory is 60 MB
+RUN-1003 : finish command "download -bit Y:/release/student_music_top.bit -mode jtag -cable 0" in  16.566591s wall, 0.125000s user + 0.031250s system = 0.156250s CPU (0.9%)
+
+RUN-1004 : used memory is 30 MB, reserved memory is 16 MB, peak memory is 60 MB
+SRAM_PROGRAM_COMMAND_COMPLETED
+RUN-1002 : start command "download -bit Y:/release/student_music_top.bit -mode x_rdbk -cable 0"
+PRG-2014 : Chip validation success: EG4X20
+RUN-1002 : start command "bit_to_vec -chip EG4X20 -m x_rdbk -freq 3.000000 -bit Y:/release/student_music_top.bit"
+PRG-3001 : BIT2VEC::ReadBack: completed, 0 bits have been masked.
+RUN-1003 : finish command "bit_to_vec -chip EG4X20 -m x_rdbk -freq 3.000000 -bit Y:/release/student_music_top.bit" in  0.262173s wall, 0.234375s user + 0.031250s system = 0.265625s CPU (101.3%)
+
+RUN-1004 : used memory is 140 MB, reserved memory is 131 MB, peak memory is 167 MB
+RUN-1002 : start command "program -cable 0 -spd 1 -p"
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+RUN-1003 : finish command "program -cable 0 -spd 1 -p" in  45.526014s wall, 0.140625s user + 0.015625s system = 0.156250s CPU (0.3%)
+
+RUN-1004 : used memory is 166 MB, reserved memory is 157 MB, peak memory is 167 MB
+RUN-1003 : finish command "download -bit Y:/release/student_music_top.bit -mode x_rdbk -cable 0" in  45.892506s wall, 0.375000s user + 0.046875s system = 0.421875s CPU (0.9%)
+
+RUN-1004 : used memory is 166 MB, reserved memory is 157 MB, peak memory is 167 MB
+SRAM_VERIFY_COMMAND_COMPLETED
+RUN-1002 : start command "check_reg -reg done_reg -file Y:/build/hardware/done_reg.out -cable 0"
+RUN-1002 : start command "program -output Y:/build/hardware/done_reg.out -spd 1 -cable 0"
+PRG-2002 : Program output_file Y:/build/hardware/done_reg.out.out
+RUN-1003 : finish command "program -output Y:/build/hardware/done_reg.out -spd 1 -cable 0" in  0.102567s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 31 MB, reserved memory is 17 MB, peak memory is 167 MB
+RUN-1003 : finish command "check_reg -reg done_reg -file Y:/build/hardware/done_reg.out -cable 0" in  0.161124s wall, 0.062500s user + 0.000000s system = 0.062500s CPU (38.8%)
+
+RUN-1004 : used memory is 31 MB, reserved memory is 17 MB, peak memory is 167 MB
+HARDWARE_PROGRAM_FAILED: 

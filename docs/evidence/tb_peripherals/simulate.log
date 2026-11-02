@@ -31,7 +31,7 @@ source run.tcl
 ## if {[llength [get_objects -quiet /tb_peripherals/rgb_high]] > 0} {log_vcd /tb_peripherals/rgb_high}
 ## run all
 PASS tb_peripherals: reset synchronizer, key bounce/hold/rearm, all BCD codes, scan blanking and RGB PWM
-$finish called at time : 28679 ns : File "Z:/tb/tb_peripherals.sv" Line 180
+$finish called at time : 28679 ns : File "Y:/tb/tb_peripherals.sv" Line 180
 ## close_vcd
 ## quit
-INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:41:04 2026...
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 23:55:06 2026...

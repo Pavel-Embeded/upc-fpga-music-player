@@ -6,11 +6,17 @@ module tb_student_music_top;
     reg [2:0] key_n = 3'b111;
     wire [7:0] seg_n;
     wire [3:0] digit_en;
+    wire [3:0] digit_en_physical;
+    wire [3:0] digit_en_reference;
+    assign digit_en = ~digit_en_physical;
     wire [2:0] rgb;
     wire beep;
     student_music_top #(.CLK_HZ(8000), .DEBOUNCE_MS(10)) dut (
         .clk(clk), .reset_n(reset_n), .key_n(key_n),
-        .seg_n(seg_n), .digit_en(digit_en), .rgb(rgb), .beep(beep));
+        .seg_n(seg_n), .digit_en(digit_en_physical), .rgb(rgb), .beep(beep));
+    student_music_top #(.CLK_HZ(8000), .DEBOUNCE_MS(10), .DIGIT_ACTIVE_LOW(0)) reference (
+        .clk(clk), .reset_n(reset_n), .key_n(key_n),
+        .seg_n(), .digit_en(digit_en_reference), .rgb(), .beep());
 
     integer events = 0;
     integer seen_digits = 0;
@@ -22,6 +28,7 @@ module tb_student_music_top;
     reg [3:0] expected_bcd;
     reg [7:0] expected_seg;
     reg [2:0] active_channels;
+    reg [2:0] expected_channels;
     integer position;
 
     function automatic [7:0] decimal_segments(input [3:0] digit);
@@ -46,6 +53,7 @@ module tb_student_music_top;
 
     task automatic select_keys(input [2:0] mask, input [1:0] expected_track,
                                input [15:0] expected_digits);
+        integer prior_lit_samples;
         release_keys();
         base_events = events;
         @(negedge clk); key_n = ~mask;
@@ -55,12 +63,15 @@ module tb_student_music_top;
             $fatal(1,"FAIL selected student");
         if (dut.step_index !== 0 || dut.u_music.slot_count > 25)
             $fatal(1,"FAIL switch restarts music");
+        prior_lit_samples = lit_samples;
         cycles(3000);
         if (events != base_events + 1) $fatal(1,"FAIL long press repeated");
+        if (lit_samples == prior_lit_samples) $fatal(1,"FAIL selected student color stayed dark");
     endtask
 
     always @(posedge clk) begin
         #1;
+        if (digit_en !== digit_en_reference) $fatal(1,"FAIL digit polarity profiles disagree");
         if (dut.restart) events = events + 1;
         if (dut.rst_n) begin
             if ($isunknown({seg_n,digit_en,rgb,beep})) $fatal(1,"FAIL unknown output");
@@ -85,8 +96,11 @@ module tb_student_music_top;
                 if (seg_n !== expected_seg) $fatal(1,"FAIL BCD display or digit order");
             end
             active_channels = ~rgb;
-            if ((active_channels & ~(3'b001 << dut.track)) != 0)
+            expected_channels = (dut.track == 2) ? 3'b011 : (3'b001 << dut.track);
+            if ((active_channels & ~expected_channels) != 0)
                 $fatal(1,"FAIL wrong student color");
+            if (active_channels != 0 && active_channels !== expected_channels)
+                $fatal(1,"FAIL incomplete selected color");
             if (!dut.gate && rgb !== 3'b111) $fatal(1,"FAIL RGB during silence");
             if (active_channels != 0) lit_samples = lit_samples + 1;
         end
@@ -129,7 +143,7 @@ module tb_student_music_top;
         @(posedge clk); #1;
         if (dut.rst_n !== 1) $fatal(1,"FAIL reset release second stage");
         cycles(30);
-        $display("PASS tb_student_music_top: debounce, selection, scan, RGB, restart, reset");
+        $display("PASS tb_student_music_top: debounce, selection, scan, per-student RGB activity, restart, reset");
         $finish;
     end
 

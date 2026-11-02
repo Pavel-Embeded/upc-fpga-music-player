@@ -29,7 +29,7 @@ report_timing_status -file implementation.status
 report_timing_summary -file implementation.timing
 report_clock_summary -file clocks.txt
 export_db implementation.db
-bitgen -bit student_music_top.bit
+bitgen -bit student_music_top.bit -gen_mask
 puts "BUILD_COMPLETE: $out_dir"
 } build_error]} {
     puts stderr "BUILD_FAILED: $build_error"

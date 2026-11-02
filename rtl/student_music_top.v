@@ -6,7 +6,9 @@ module student_music_top #(
     parameter [15:0] STUDENT0 = 16'h0323,
     parameter [15:0] STUDENT1 = 16'h0302,
     parameter [15:0] STUDENT2 = 16'h0308,
-    parameter integer RGB_ACTIVE_LOW = 1
+    parameter integer RGB_ACTIVE_LOW = 1,
+    parameter integer DIGIT_ACTIVE_LOW = 1,
+    parameter [2:0] STUDENT2_COLOR = 3'b011
 ) (
     input wire clk,
     input wire reset_n,
@@ -17,6 +19,9 @@ module student_music_top #(
     output wire beep
 );
     wire rst_n;
+    wire [3:0] digit_select;
+    // 扫描器内部保持独热高有效，板端极性在此转换。
+    assign digit_en = DIGIT_ACTIVE_LOW ? ~digit_select : digit_select;
     wire [2:0] press;
     wire restart = |press;
     reg [1:0] track;
@@ -47,7 +52,8 @@ module student_music_top #(
         .note(note), .gate(gate), .beep(beep));
     sevenseg_scan #(.CLK_HZ(CLK_HZ)) u_display (
         .clk(clk), .rst_n(rst_n), .restart(restart), .digits(digits),
-        .seg_n(seg_n), .digit_en(digit_en));
-    rgb_pitch #(.CLK_HZ(CLK_HZ), .ACTIVE_LOW(RGB_ACTIVE_LOW)) u_rgb (
+        .seg_n(seg_n), .digit_en(digit_select));
+    // M12 单路高低电平测试均无灯光响应，第三色暂由两路正常通道合成。
+    rgb_pitch #(.CLK_HZ(CLK_HZ), .ACTIVE_LOW(RGB_ACTIVE_LOW), .COLOR2(STUDENT2_COLOR)) u_rgb (
         .clk(clk), .rst_n(rst_n), .track(track), .note(note), .gate(gate), .rgb(rgb));
 endmodule

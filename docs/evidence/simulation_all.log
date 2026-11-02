@@ -1,18 +1,18 @@
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/key_filter.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/key_filter.v" into library work
 INFO: [VRFC 10-311] analyzing module key_filter
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/music_player.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/music_player.v" into library work
 INFO: [VRFC 10-311] analyzing module music_player
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/reset_sync.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/reset_sync.v" into library work
 INFO: [VRFC 10-311] analyzing module reset_sync
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/rgb_pitch.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/rgb_pitch.v" into library work
 INFO: [VRFC 10-311] analyzing module rgb_pitch
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/sevenseg_scan.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/sevenseg_scan.v" into library work
 INFO: [VRFC 10-311] analyzing module sevenseg_scan
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/student_music_top.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/student_music_top.v" into library work
 INFO: [VRFC 10-311] analyzing module student_music_top
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/tone_generator.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/tone_generator.v" into library work
 INFO: [VRFC 10-311] analyzing module tone_generator
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/tb/tb_music_nominal.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/tb/tb_music_nominal.sv" into library work
 INFO: [VRFC 10-311] analyzing module tb_music_nominal
 Vivado Simulator 2018.3
 Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
@@ -59,26 +59,25 @@ source run.tcl
 ## if {[llength [get_objects -quiet /tb_music_nominal/rgb_high]] > 0} {log_vcd /tb_music_nominal/rgb_high}
 ## run all
 PASS tb_music_nominal: default 50 MHz constants and short white-box boundary windows; not a full 10-second run
-$finish called at time : 2551 ns : File "Z:/tb/tb_music_nominal.sv" Line 86
+$finish called at time : 2551 ns : File "Y:/tb/tb_music_nominal.sv" Line 86
 ## close_vcd
 ## quit
-INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:40:55 2026...
-VERIFIED tb_music_nominal
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/key_filter.v" into library work
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 23:54:58 2026...
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/key_filter.v" into library work
 INFO: [VRFC 10-311] analyzing module key_filter
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/music_player.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/music_player.v" into library work
 INFO: [VRFC 10-311] analyzing module music_player
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/reset_sync.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/reset_sync.v" into library work
 INFO: [VRFC 10-311] analyzing module reset_sync
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/rgb_pitch.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/rgb_pitch.v" into library work
 INFO: [VRFC 10-311] analyzing module rgb_pitch
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/sevenseg_scan.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/sevenseg_scan.v" into library work
 INFO: [VRFC 10-311] analyzing module sevenseg_scan
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/student_music_top.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/student_music_top.v" into library work
 INFO: [VRFC 10-311] analyzing module student_music_top
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/tone_generator.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/tone_generator.v" into library work
 INFO: [VRFC 10-311] analyzing module tone_generator
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/tb/tb_music_player.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/tb/tb_music_player.sv" into library work
 INFO: [VRFC 10-311] analyzing module tb_music_player
 Vivado Simulator 2018.3
 Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
@@ -125,26 +124,25 @@ source run.tcl
 ## if {[llength [get_objects -quiet /tb_music_player/rgb_high]] > 0} {log_vcd /tb_music_player/rgb_high}
 ## run all
 PASS tb_music_player: three tracks, two exact 10-second loops each, rests and restart
-$finish called at time : 4861201 ns : File "Z:/tb/tb_music_player.sv" Line 94
+$finish called at time : 4861201 ns : File "Y:/tb/tb_music_player.sv" Line 94
 ## close_vcd
 ## quit
-INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:41:00 2026...
-VERIFIED tb_music_player
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/key_filter.v" into library work
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 23:55:03 2026...
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/key_filter.v" into library work
 INFO: [VRFC 10-311] analyzing module key_filter
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/music_player.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/music_player.v" into library work
 INFO: [VRFC 10-311] analyzing module music_player
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/reset_sync.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/reset_sync.v" into library work
 INFO: [VRFC 10-311] analyzing module reset_sync
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/rgb_pitch.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/rgb_pitch.v" into library work
 INFO: [VRFC 10-311] analyzing module rgb_pitch
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/sevenseg_scan.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/sevenseg_scan.v" into library work
 INFO: [VRFC 10-311] analyzing module sevenseg_scan
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/student_music_top.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/student_music_top.v" into library work
 INFO: [VRFC 10-311] analyzing module student_music_top
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/tone_generator.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/tone_generator.v" into library work
 INFO: [VRFC 10-311] analyzing module tone_generator
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/tb/tb_peripherals.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/tb/tb_peripherals.sv" into library work
 INFO: [VRFC 10-311] analyzing module tb_peripherals
 Vivado Simulator 2018.3
 Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
@@ -195,26 +193,25 @@ source run.tcl
 ## if {[llength [get_objects -quiet /tb_peripherals/rgb_high]] > 0} {log_vcd /tb_peripherals/rgb_high}
 ## run all
 PASS tb_peripherals: reset synchronizer, key bounce/hold/rearm, all BCD codes, scan blanking and RGB PWM
-$finish called at time : 28679 ns : File "Z:/tb/tb_peripherals.sv" Line 180
+$finish called at time : 28679 ns : File "Y:/tb/tb_peripherals.sv" Line 180
 ## close_vcd
 ## quit
-INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:41:04 2026...
-VERIFIED tb_peripherals
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/key_filter.v" into library work
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 23:55:06 2026...
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/key_filter.v" into library work
 INFO: [VRFC 10-311] analyzing module key_filter
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/music_player.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/music_player.v" into library work
 INFO: [VRFC 10-311] analyzing module music_player
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/reset_sync.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/reset_sync.v" into library work
 INFO: [VRFC 10-311] analyzing module reset_sync
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/rgb_pitch.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/rgb_pitch.v" into library work
 INFO: [VRFC 10-311] analyzing module rgb_pitch
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/sevenseg_scan.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/sevenseg_scan.v" into library work
 INFO: [VRFC 10-311] analyzing module sevenseg_scan
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/student_music_top.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/student_music_top.v" into library work
 INFO: [VRFC 10-311] analyzing module student_music_top
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/tone_generator.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/tone_generator.v" into library work
 INFO: [VRFC 10-311] analyzing module tone_generator
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/tb/tb_student_music_top.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/tb/tb_student_music_top.sv" into library work
 INFO: [VRFC 10-311] analyzing module tb_student_music_top
 Vivado Simulator 2018.3
 Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
@@ -230,8 +227,9 @@ Compiling module work.key_filter(CLK_HZ=8000)
 Compiling module work.music_player(CLK_HZ=8000)
 Compiling module work.tone_generator(CLK_HZ=8000)
 Compiling module work.sevenseg_scan(CLK_HZ=8000)
-Compiling module work.rgb_pitch(CLK_HZ=8000)
+Compiling module work.rgb_pitch(CLK_HZ=8000,COLOR2=3'b...
 Compiling module work.student_music_top(CLK_HZ=8000)
+Compiling module work.student_music_top(CLK_HZ=8000,DI...
 Compiling module work.tb_student_music_top
 Built simulation snapshot tb_student_music_top
 
@@ -276,26 +274,25 @@ source run.tcl
 ## log_vcd /tb_student_music_top/dut/rst_n
 ## run all
 PASS tb_student_music_top: debounce, selection, scan, RGB, restart, reset
-$finish called at time : 192107 ns : File "Z:/tb/tb_student_music_top.sv" Line 133
+$finish called at time : 192107 ns : File "Y:/tb/tb_student_music_top.sv" Line 144
 ## close_vcd
 ## quit
-INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:41:08 2026...
-VERIFIED tb_student_music_top
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/key_filter.v" into library work
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 23:55:10 2026...
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/key_filter.v" into library work
 INFO: [VRFC 10-311] analyzing module key_filter
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/music_player.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/music_player.v" into library work
 INFO: [VRFC 10-311] analyzing module music_player
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/reset_sync.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/reset_sync.v" into library work
 INFO: [VRFC 10-311] analyzing module reset_sync
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/rgb_pitch.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/rgb_pitch.v" into library work
 INFO: [VRFC 10-311] analyzing module rgb_pitch
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/sevenseg_scan.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/sevenseg_scan.v" into library work
 INFO: [VRFC 10-311] analyzing module sevenseg_scan
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/student_music_top.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/student_music_top.v" into library work
 INFO: [VRFC 10-311] analyzing module student_music_top
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/tone_generator.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/tone_generator.v" into library work
 INFO: [VRFC 10-311] analyzing module tone_generator
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/tb/tb_tone_generator.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/tb/tb_tone_generator.sv" into library work
 INFO: [VRFC 10-311] analyzing module tb_tone_generator
 Vivado Simulator 2018.3
 Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
@@ -344,8 +341,6 @@ source run.tcl
 ## close_vcd
 ## run all
 PASS tb_tone_generator: all 15 note periods at 50 MHz, mute, invalid note, restart and reset
-$finish called at time : 94999274 ns : File "Z:/tb/tb_tone_generator.sv" Line 91
+$finish called at time : 94999274 ns : File "Y:/tb/tb_tone_generator.sv" Line 91
 ## quit
-INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:41:16 2026...
-VERIFIED tb_tone_generator
-ALL_TESTS_PASS: 5 benches
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 23:55:19 2026...

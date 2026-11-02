@@ -31,7 +31,7 @@ source run.tcl
 ## if {[llength [get_objects -quiet /tb_music_player/rgb_high]] > 0} {log_vcd /tb_music_player/rgb_high}
 ## run all
 PASS tb_music_player: three tracks, two exact 10-second loops each, rests and restart
-$finish called at time : 4861201 ns : File "Z:/tb/tb_music_player.sv" Line 94
+$finish called at time : 4861201 ns : File "Y:/tb/tb_music_player.sv" Line 94
 ## close_vcd
 ## quit
-INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:41:00 2026...
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 23:55:03 2026...

@@ -12,7 +12,8 @@ Compiling module work.key_filter(CLK_HZ=8000)
 Compiling module work.music_player(CLK_HZ=8000)
 Compiling module work.tone_generator(CLK_HZ=8000)
 Compiling module work.sevenseg_scan(CLK_HZ=8000)
-Compiling module work.rgb_pitch(CLK_HZ=8000)
+Compiling module work.rgb_pitch(CLK_HZ=8000,COLOR2=3'b...
 Compiling module work.student_music_top(CLK_HZ=8000)
+Compiling module work.student_music_top(CLK_HZ=8000,DI...
 Compiling module work.tb_student_music_top
 Built simulation snapshot tb_student_music_top

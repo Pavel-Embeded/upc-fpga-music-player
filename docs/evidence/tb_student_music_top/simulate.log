@@ -39,8 +39,8 @@ source run.tcl
 ## log_vcd /tb_student_music_top/dut/press
 ## log_vcd /tb_student_music_top/dut/rst_n
 ## run all
-PASS tb_student_music_top: debounce, selection, scan, RGB, restart, reset
-$finish called at time : 192107 ns : File "Z:/tb/tb_student_music_top.sv" Line 133
+PASS tb_student_music_top: debounce, selection, scan, per-student RGB activity, restart, reset
+$finish called at time : 192107 ns : File "Y:/tb/tb_student_music_top.sv" Line 147
 ## close_vcd
 ## quit
-INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:41:08 2026...
+INFO: [Common 17-206] Exiting xsim at Tue Nov  3 00:14:28 2026...

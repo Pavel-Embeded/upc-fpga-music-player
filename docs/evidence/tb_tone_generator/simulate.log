@@ -33,6 +33,6 @@ source run.tcl
 ## close_vcd
 ## run all
 PASS tb_tone_generator: all 15 note periods at 50 MHz, mute, invalid note, restart and reset
-$finish called at time : 94999274 ns : File "Z:/tb/tb_tone_generator.sv" Line 91
+$finish called at time : 94999274 ns : File "Y:/tb/tb_tone_generator.sv" Line 91
 ## quit
-INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:41:16 2026...
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 23:55:19 2026...

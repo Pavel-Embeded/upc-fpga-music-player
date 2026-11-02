@@ -8,12 +8,12 @@ IO Statistics
   #inout                    0
 
 Utilization Statistics
-#lut                      445   out of  19600    2.27%
+#lut                      447   out of  19600    2.28%
 #reg                      174   out of  19600    0.89%
-#le                       453
-  #lut only               279   out of    453   61.59%
-  #reg only                 8   out of    453    1.77%
-  #lut&reg                166   out of    453   36.64%
+#le                       455
+  #lut only               281   out of    455   61.76%
+  #reg only                 8   out of    455    1.76%
+  #lut&reg                166   out of    455   36.48%
 #bram                       0   out of     64    0.00%
   #bram9k                   0
   #fifo9k                   0
@@ -54,25 +54,25 @@ Report Clock Domain Luts:
 ------------------------------------------------------------------------------------------------------------
   Index   |  Name   |  Frequency   |  LUT As Logic   |  LUT As Shifter   |  LUT As Dram   |  BRAM   |  DSP
 ------------------------------------------------------------------------------------------------------------
-  #1      |  clk50  |  50MHz       |  214            |  0                |  0             |  0      |  0
+  #1      |  clk50  |  50MHz       |  211            |  0                |  0             |  0      |  0
 ------------------------------------------------------------------------------------------------------------
 
 Clock Resource Statistics
 Index     ClockNet     Type               DriverType         Driver          Fanout
-#1        clk_dup_1    Global             io                 clk_syn_2.di    108
+#1        clk_dup_1    Global             io                 clk_syn_2.di    105
 
 Report Hierarchy Area:
 +-----------------------------------------------------------------------------------------+
 |Instance        |Module            |le      |lut     |ripple  |seq     |bram    |dsp     |
 +-----------------------------------------------------------------------------------------+
-|top             |student_music_top |453     |374     |71      |174     |0       |0       |
-|  keys[0]$u_key |key_filter        |40      |33      |5       |23      |0       |0       |
+|top             |student_music_top |455     |376     |71      |174     |0       |0       |
+|  keys[0]$u_key |key_filter        |41      |34      |5       |23      |0       |0       |
 |  keys[1]$u_key |key_filter        |41      |34      |5       |23      |0       |0       |
-|  keys[2]$u_key |key_filter        |41      |34      |5       |23      |0       |0       |
-|  u_display     |sevenseg_scan     |54      |46      |8       |23      |0       |0       |
-|  u_music       |music_player      |79      |57      |22      |26      |0       |0       |
+|  keys[2]$u_key |key_filter        |40      |33      |5       |23      |0       |0       |
+|  u_display     |sevenseg_scan     |55      |47      |8       |25      |0       |0       |
+|  u_music       |music_player      |80      |58      |22      |26      |0       |0       |
 |  u_rgb         |rgb_pitch         |41      |26      |15      |16      |0       |0       |
-|  u_tone        |tone_generator    |146     |135     |11      |35      |0       |0       |
+|  u_tone        |tone_generator    |144     |133     |11      |34      |0       |0       |
 |  u_reset       |reset_sync        |2       |0       |0       |2       |0       |0       |
 +-----------------------------------------------------------------------------------------+
 
@@ -80,10 +80,10 @@ Report Hierarchy Area:
 DataNet Average Fanout:
 
    Index     Fanout     Nets  
-    #1          1       270   
-    #2          2       143   
-    #3          3        43   
-    #4          4        8    
+    #1          1       278   
+    #2          2       135   
+    #3          3        48   
+    #4          4        4    
     #5        5-10       16   
     #6        11-50      23   
     #7       101-500     1    

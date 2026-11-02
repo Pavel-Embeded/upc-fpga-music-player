@@ -1,0 +1,34 @@
+RUN-1002 : start command "connect_cable -allink"
+RUN-1003 : finish command "connect_cable -allink" in  0.000005s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 23 MB, reserved memory is 9 MB, peak memory is 23 MB
+RUN-1002 : start command "list_cable"
+PRG-1000 : Connect device:
+0:EG4X20
+
+RUN-1003 : finish command "list_cable" in  0.136969s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 25 MB, reserved memory is 10 MB, peak memory is 25 MB
+RUN-1002 : start command "read_device_id -cable 0"
+EG4X20
+RUN-1003 : finish command "read_device_id -cable 0" in  0.085127s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (18.4%)
+
+RUN-1004 : used memory is 25 MB, reserved memory is 10 MB, peak memory is 25 MB
+RUN-1002 : start command "download -bit Y:/build/hardware/blue_high_test/output/student_music_top.bit -mode jtag -cable 0"
+PRG-2014 : Chip validation success: EG4X20
+RUN-1002 : start command "bit_to_vec -chip EG4X20 -m jtag_burst -freq 3.000000 -bit Y:/build/hardware/blue_high_test/output/student_music_top.bit"
+RUN-1003 : finish command "bit_to_vec -chip EG4X20 -m jtag_burst -freq 3.000000 -bit Y:/build/hardware/blue_high_test/output/student_music_top.bit" in  0.087783s wall, 0.078125s user + 0.000000s system = 0.078125s CPU (89.0%)
+
+RUN-1004 : used memory is 44 MB, reserved memory is 30 MB, peak memory is 60 MB
+RUN-1002 : start command "program -cable 0 -mode svf -spd 8 -p"
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+RUN-1003 : finish command "program -cable 0 -mode svf -spd 8 -p" in  16.298398s wall, 0.078125s user + 0.015625s system = 0.093750s CPU (0.6%)
+
+RUN-1004 : used memory is 30 MB, reserved memory is 17 MB, peak memory is 60 MB
+RUN-1003 : finish command "download -bit Y:/build/hardware/blue_high_test/output/student_music_top.bit -mode jtag -cable 0" in  16.592743s wall, 0.171875s user + 0.015625s system = 0.187500s CPU (1.1%)
+
+RUN-1004 : used memory is 31 MB, reserved memory is 17 MB, peak memory is 60 MB
+DIAGNOSTIC_SRAM_LOADED_BLUE_PIN_HIGH

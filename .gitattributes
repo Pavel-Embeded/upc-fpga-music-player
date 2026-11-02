@@ -7,10 +7,12 @@
 *.ps1 text eol=lf
 *.py text eol=lf
 *.json text eol=lf
+*.svf text eol=lf
 *.docx binary
 *.png binary
 *.wav binary
 *.bit binary
+*.bmk binary
 *.log -text
 *.vcd -text
 *.area -text

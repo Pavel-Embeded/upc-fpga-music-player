@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-03",
+  "display": "Corrected active-low digit select; user confirmed normal display",
+  "third_channel_pin": "M12",
+  "third_channel_tests": {
+    "constant_low_drive": "user reported no light",
+    "constant_high_drive": "user reported no light"
+  },
+  "compatibility_configuration": "STUDENT2_COLOR=011; channels P12/N12 combined",
+  "compatibility_SRAM_download": "completed 100 percent before USB read failure",
+  "compatibility_readback": "failed: USB data read error; not verified",
+  "compatibility_lights": "not yet confirmed on hardware",
+  "latest_restore": "failed: unknown cable / USB open error",
+  "device_restart_exit_code": 3010,
+  "system_reboot_required": true,
+  "flash_programmed": false,
+  "audio_recording": "16 seconds analyzed locally; no reliable melody or loop identification",
+  "scope_note": "Earlier DONE and full SRAM readback passes belong to the earlier digit-polarity diagnostic, not the latest mixed-color image"
+}

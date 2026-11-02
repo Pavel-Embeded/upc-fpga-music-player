@@ -1,0 +1,60 @@
+RUN-1002 : start command "connect_cable -allink"
+RUN-1003 : finish command "connect_cable -allink" in  0.000005s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 23 MB, reserved memory is 9 MB, peak memory is 23 MB
+RUN-1002 : start command "list_cable"
+PRG-1000 : Connect device:
+0:EG4X20
+
+RUN-1003 : finish command "list_cable" in  0.137238s wall, 0.000000s user + 0.015625s system = 0.015625s CPU (11.4%)
+
+RUN-1004 : used memory is 25 MB, reserved memory is 10 MB, peak memory is 25 MB
+RUN-1002 : start command "read_device_id -cable 0"
+EG4X20
+RUN-1003 : finish command "read_device_id -cable 0" in  0.085068s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 25 MB, reserved memory is 10 MB, peak memory is 25 MB
+CONNECTED_DEVICE: EG4X20
+RUN-1002 : start command "download -bit Y:/release/student_music_top.bit -mode jtag -cable 0"
+PRG-2014 : Chip validation success: EG4X20
+RUN-1002 : start command "bit_to_vec -chip EG4X20 -m jtag_burst -freq 3.000000 -bit Y:/release/student_music_top.bit"
+RUN-1003 : finish command "bit_to_vec -chip EG4X20 -m jtag_burst -freq 3.000000 -bit Y:/release/student_music_top.bit" in  0.086950s wall, 0.046875s user + 0.031250s system = 0.078125s CPU (89.9%)
+
+RUN-1004 : used memory is 45 MB, reserved memory is 31 MB, peak memory is 60 MB
+RUN-1002 : start command "program -cable 0 -mode svf -spd 8 -p"
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************************************************
+RUN-1003 : finish command "program -cable 0 -mode svf -spd 8 -p" in  16.321581s wall, 0.031250s user + 0.109375s system = 0.140625s CPU (0.9%)
+
+RUN-1004 : used memory is 31 MB, reserved memory is 16 MB, peak memory is 60 MB
+RUN-1003 : finish command "download -bit Y:/release/student_music_top.bit -mode jtag -cable 0" in  16.622816s wall, 0.078125s user + 0.140625s system = 0.218750s CPU (1.3%)
+
+RUN-1004 : used memory is 31 MB, reserved memory is 16 MB, peak memory is 60 MB
+SRAM_PROGRAM_COMMAND_COMPLETED
+RUN-1002 : start command "download -bit Y:/release/student_music_top.bit -mode x_rdbk -cable 0"
+PRG-2014 : Chip validation success: EG4X20
+RUN-1002 : start command "bit_to_vec -chip EG4X20 -m x_rdbk -freq 3.000000 -bit Y:/release/student_music_top.bit"
+PRG-3001 : BIT2VEC::ReadBack: completed, 0 bits have been masked.
+RUN-1003 : finish command "bit_to_vec -chip EG4X20 -m x_rdbk -freq 3.000000 -bit Y:/release/student_music_top.bit" in  0.411728s wall, 0.343750s user + 0.062500s system = 0.406250s CPU (98.7%)
+
+RUN-1004 : used memory is 139 MB, reserved memory is 130 MB, peak memory is 167 MB
+RUN-1002 : start command "program -cable 0 -spd 1 -p"
+
+0%   10   20   30   40   50   60   70   80   90   100%
+|----|----|----|----|----|----|----|----|----|----|
+***************PRG-9500 ERROR: USB Error: read data failed
+
+RUN-1003 : finish command "program -cable 0 -spd 1 -p" in  16.841909s wall, 0.015625s user + 0.015625s system = 0.031250s CPU (0.2%)
+
+RUN-1004 : used memory is 146 MB, reserved memory is 137 MB, peak memory is 167 MB
+RUN-1002 : start command "program -cable 0 -spd 1 -p"
+PRG-9505 ERROR: USB device open error, please re-connect the USB cable!
+RUN-1003 : finish command "program -cable 0 -spd 1 -p" in  0.014790s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (105.6%)
+
+RUN-1004 : used memory is 39 MB, reserved memory is 25 MB, peak memory is 167 MB
+RUN-1003 : finish command "download -bit Y:/release/student_music_top.bit -mode x_rdbk -cable 0" in  17.451113s wall, 0.421875s user + 0.109375s system = 0.531250s CPU (3.0%)
+
+RUN-1004 : used memory is 39 MB, reserved memory is 25 MB, peak memory is 167 MB
+HARDWARE_PROGRAM_FAILED: 

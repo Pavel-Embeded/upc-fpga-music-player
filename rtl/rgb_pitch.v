@@ -2,7 +2,10 @@
 
 module rgb_pitch #(
     parameter integer CLK_HZ = 50000000,
-    parameter integer ACTIVE_LOW = 1
+    parameter integer ACTIVE_LOW = 1,
+    parameter [2:0] COLOR0 = 3'b001,
+    parameter [2:0] COLOR1 = 3'b010,
+    parameter [2:0] COLOR2 = 3'b100
 ) (
     input wire clk,
     input wire rst_n,
@@ -18,8 +21,8 @@ module rgb_pitch #(
     wire [7:0] duty = (note == 0) ? 8'd0 : 8'd32 + {note, 3'b000};
     wire lit = rst_n && gate && (phase < duty);
     wire [2:0] channels = !lit ? 3'b000 :
-                          (track == 0) ? 3'b001 :
-                          (track == 1) ? 3'b010 : 3'b100;
+                          (track == 0) ? COLOR0 :
+                          (track == 1) ? COLOR1 : COLOR2;
     assign rgb = ACTIVE_LOW ? ~channels : channels;
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin divider <= 0; phase <= 0; end

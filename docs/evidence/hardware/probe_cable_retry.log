@@ -1,0 +1,31 @@
+PROBE_BEGIN_READ_ONLY
+PROBE_COMMAND: connect_cable -allink
+RUN-1002 : start command "connect_cable -allink"
+RUN-1003 : finish command "connect_cable -allink" in  0.000005s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 23 MB, reserved memory is 9 MB, peak memory is 23 MB
+PROBE_RESULT: 
+PROBE_COMMAND: connect_cable -current
+RUN-1002 : start command "connect_cable -current"
+PRG-1000 : Current download will using allink cable
+RUN-1003 : finish command "connect_cable -current" in  0.000015s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 23 MB, reserved memory is 9 MB, peak memory is 23 MB
+PROBE_RESULT: 
+PROBE_COMMAND: list_cable
+RUN-1002 : start command "list_cable"
+PRG-1000 : Connect device:
+0:EG4X20
+
+RUN-1003 : finish command "list_cable" in  0.138169s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 25 MB, reserved memory is 10 MB, peak memory is 25 MB
+PROBE_RESULT: 
+PROBE_COMMAND: read_device_id -cable 0
+RUN-1002 : start command "read_device_id -cable 0"
+EG4X20
+RUN-1003 : finish command "read_device_id -cable 0" in  0.085093s wall, 0.000000s user + 0.000000s system = 0.000000s CPU (n/a%)
+
+RUN-1004 : used memory is 25 MB, reserved memory is 10 MB, peak memory is 25 MB
+PROBE_RESULT: EG4X20
+PROBE_END_READ_ONLY

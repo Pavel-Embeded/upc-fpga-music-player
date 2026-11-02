@@ -2,15 +2,15 @@
 | QoR metrics               |         value               |
 -----------------------------------------------------------
 | Timing                    |                             |
-|     Setup WNS             |         5694                |
+|     Setup WNS             |         7216                |
 |     Setup TNS             |            0                |
 |     Num of violated S-EP  |            0                |
-|     Hold WNS              |          181                |
+|     Hold WNS              |          202                |
 |     Hold TNS              |            0                |
 |     Num of violated H-EP  |            0                |
 -----------------------------------------------------------
 | Routing Resource          |                             |
-|     Wire length           |        31104                |
+|     Wire length           |        30368                |
 -----------------------------------------------------------
 | Utilization               |                             |
 |     #slices               |          233                |

@@ -1,16 +1,16 @@
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/key_filter.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/key_filter.v" into library work
 INFO: [VRFC 10-311] analyzing module key_filter
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/music_player.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/music_player.v" into library work
 INFO: [VRFC 10-311] analyzing module music_player
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/reset_sync.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/reset_sync.v" into library work
 INFO: [VRFC 10-311] analyzing module reset_sync
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/rgb_pitch.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/rgb_pitch.v" into library work
 INFO: [VRFC 10-311] analyzing module rgb_pitch
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/sevenseg_scan.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/sevenseg_scan.v" into library work
 INFO: [VRFC 10-311] analyzing module sevenseg_scan
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/student_music_top.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/student_music_top.v" into library work
 INFO: [VRFC 10-311] analyzing module student_music_top
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/tone_generator.v" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/rtl/tone_generator.v" into library work
 INFO: [VRFC 10-311] analyzing module tone_generator
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/tb/tb_student_music_top.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Y:/tb/tb_student_music_top.sv" into library work
 INFO: [VRFC 10-311] analyzing module tb_student_music_top

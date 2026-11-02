@@ -30,6 +30,10 @@ try {
     if ($bitFile.Length -eq 0 -or $bitFile.LastWriteTimeUtc -lt $startedAt) {
         throw 'TD did not generate a new nonempty bitstream.'
     }
+    $maskFile = Get-Item -LiteralPath 'build\td\student_music_top.bmk'
+    if ($maskFile.Length -eq 0 -or $maskFile.LastWriteTimeUtc -lt $startedAt) {
+        throw 'TD did not generate the matching SRAM readback mask.'
+    }
     $timing = Get-Content -LiteralPath 'build\td\implementation.status' -Raw
     $setup = [regex]::Match($timing, 'SWNS:\s*(-?\d+(?:\.\d+)?)ns,\s*STNS:\s*(-?\d+(?:\.\d+)?)ns')
     $hold = [regex]::Match($timing, 'HWNS:\s*(-?\d+(?:\.\d+)?)ns,\s*HTNS:\s*(-?\d+(?:\.\d+)?)ns')

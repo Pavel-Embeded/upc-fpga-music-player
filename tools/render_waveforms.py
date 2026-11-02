@@ -91,8 +91,8 @@ def main():
         start=change-1300000;end=change+800000
         plot('tb_student_music_top','wave_switch.png','消抖后同步切换学号与旋律','横轴为仿真时钟周期。低电平持续 80 个周期后产生一次事件，随后选择 0302。',[
             ('key_n','.key_n','hex'),('restart','.dut.restart','bit'),('track','.dut.track','dec'),('digits','.dut.digits','bcd'),('note','.dut.note','dec'),('step_index','.dut.step_index','dec')],start,end,[start+i*300000 for i in range(8)],lambda t:str(round((t-change)/10000)))
-        plot('tb_student_music_top','wave_scan.png','四位扫描和切位消隐','CLK_HZ = 8000 的加速测试；每槽取最小 3 周期，仅用于检查位序与两拍消隐。',[
-            ('digit_en','.digit_en','hex'),('seg_n','.seg_n','hex')],100000,460000,[100000+i*60000 for i in range(7)],lambda t:str(round((t-100000)/10000)))
+        plot('tb_student_music_top','wave_scan.png','四位扫描和切位消隐','加速测试每位时隙 3 拍；图示内部高有效位选，板端由顶层反相。',[
+            ('digit_select','.digit_en','hex'),('seg_n','.seg_n','hex')],100000,460000,[100000+i*60000 for i in range(7)],lambda t:str(round((t-100000)/10000)))
     if (p/'tb_tone_generator/waveform.vcd').exists():
         plot('tb_tone_generator','wave_tone.png','50 MHz 参数下的 C4 方波','目标频率 262 Hz；半周期 95420 个时钟，实际频率约 261.9996 Hz。横轴单位 ms。',[
             ('note','.note','dec'),('gate','.gate','bit'),('beep','.beep','bit')],0,10000000000,[i*2000000000 for i in range(6)],lambda t:str(t//1000000000))
