@@ -1,0 +1,22 @@
+# 位序与任务书相同，seg_n[7] 为小数点 h。
+set_pin_assignment {clk}         { LOCATION = T8;  IOSTANDARD = LVCMOS33; }
+set_pin_assignment {reset_n}     { LOCATION = C3;  IOSTANDARD = LVCMOS33; }
+set_pin_assignment {key_n[0]}    { LOCATION = D3;  IOSTANDARD = LVCMOS33; }
+set_pin_assignment {key_n[1]}    { LOCATION = E4;  IOSTANDARD = LVCMOS33; }
+set_pin_assignment {key_n[2]}    { LOCATION = E3;  IOSTANDARD = LVCMOS33; }
+set_pin_assignment {digit_en[0]} { LOCATION = K12; IOSTANDARD = LVCMOS33; }
+set_pin_assignment {digit_en[1]} { LOCATION = L14; IOSTANDARD = LVCMOS33; }
+set_pin_assignment {digit_en[2]} { LOCATION = L13; IOSTANDARD = LVCMOS33; }
+set_pin_assignment {digit_en[3]} { LOCATION = M14; IOSTANDARD = LVCMOS33; }
+set_pin_assignment {seg_n[0]}    { LOCATION = P8;  IOSTANDARD = LVCMOS33; }
+set_pin_assignment {seg_n[1]}    { LOCATION = L7;  IOSTANDARD = LVCMOS33; }
+set_pin_assignment {seg_n[2]}    { LOCATION = N9;  IOSTANDARD = LVCMOS33; }
+set_pin_assignment {seg_n[3]}    { LOCATION = L10; IOSTANDARD = LVCMOS33; }
+set_pin_assignment {seg_n[4]}    { LOCATION = M10; IOSTANDARD = LVCMOS33; }
+set_pin_assignment {seg_n[5]}    { LOCATION = N8;  IOSTANDARD = LVCMOS33; }
+set_pin_assignment {seg_n[6]}    { LOCATION = M9;  IOSTANDARD = LVCMOS33; }
+set_pin_assignment {seg_n[7]}    { LOCATION = P9;  IOSTANDARD = LVCMOS33; }
+set_pin_assignment {rgb[0]}      { LOCATION = P12; IOSTANDARD = LVCMOS33; }
+set_pin_assignment {rgb[1]}      { LOCATION = N12; IOSTANDARD = LVCMOS33; }
+set_pin_assignment {rgb[2]}      { LOCATION = M12; IOSTANDARD = LVCMOS33; }
+set_pin_assignment {beep}        { LOCATION = P7;  IOSTANDARD = LVCMOS33; }

@@ -1,0 +1,14 @@
+build/
+*.vcd
+*.wdb
+*.jou
+*.log
+.Xil/
+*.asv
+__pycache__/
+*.logw
+*.dmp
+*.pb
+~$*
+!docs/evidence/**/*.log
+!docs/evidence/**/*.vcd

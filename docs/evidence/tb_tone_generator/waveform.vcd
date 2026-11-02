@@ -1,0 +1,40 @@
+$date
+   Mon Nov  2 21:41:11 2026
+$end
+$version
+  2018.3
+$end
+$timescale
+  1ps
+$end
+$scope module tb_tone_generator $end
+$var reg 1 ! rst_n $end
+$var reg 1 " restart $end
+$var reg 5 # note [4:0] $end
+$var reg 1 $ gate $end
+$var wire 1 % beep $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+0"
+b0 #
+0$
+0%
+$end
+#40000
+1!
+#60000
+b1 #
+1$
+#1908470000
+1%
+#3816870000
+0%
+#5725270000
+1%
+#7633670000
+0%
+#9542070000
+1%

@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-02",
+  "timezone": "Asia/Shanghai",
+  "simulator": "Vivado XSim 2018.3",
+  "implementation_tool": "Anlogic TD 6.2.168116",
+  "device": "EG4X20BG256",
+  "tests": [
+    {
+      "test": "tb_music_nominal",
+      "result": "PASS",
+      "message": "PASS tb_music_nominal: default 50 MHz constants and short white-box boundary windows; not a full 10-second run"
+    },
+    {
+      "test": "tb_music_player",
+      "result": "PASS",
+      "message": "PASS tb_music_player: three tracks, two exact 10-second loops each, rests and restart"
+    },
+    {
+      "test": "tb_peripherals",
+      "result": "PASS",
+      "message": "PASS tb_peripherals: reset synchronizer, key bounce/hold/rearm, all BCD codes, scan blanking and RGB PWM"
+    },
+    {
+      "test": "tb_student_music_top",
+      "result": "PASS",
+      "message": "PASS tb_student_music_top: debounce, selection, scan, RGB, restart, reset"
+    },
+    {
+      "test": "tb_tone_generator",
+      "result": "PASS",
+      "message": "PASS tb_tone_generator: all 15 note periods at 50 MHz, mute, invalid note, restart and reset"
+    }
+  ],
+  "rtl_test_constraint_tool_sha256": {
+    "rtl/key_filter.v": "71205169a8e49101751e158cec6a8b3353fcaab4d462124fa56dac92887846c2",
+    "rtl/music_player.v": "8451c57760779e4d0cc2f9b5fe26967e8284a8621c702880f4c2eceb88ae6243",
+    "rtl/reset_sync.v": "fbaccafd7c0a9fff5935b1c19eacc7b4f145121d4ae1aa37e16e6503c9c23336",
+    "rtl/rgb_pitch.v": "ce82d05dda9c1063a97b9d3fbd3fa477bf70fe8ceb95ee56567996299972e173",
+    "rtl/sevenseg_scan.v": "1af761662899a5816b50bca732e67102e59b378e6b475edfc262efbc0e84a239",
+    "rtl/student_music_top.v": "b413074370e58a035ae32ba3171f7a9fd3924308a11011ffc1b5f95c23bebd25",
+    "rtl/tone_generator.v": "bd1bea5c75abcc939530a6415fb1ce676e6d0f8da0608c160e05ea6c3921c4d5",
+    "tb/tb_music_nominal.sv": "fc51eb809cad7c44704cec9b4e6b4886b55d23455d5f324c55daa2a018c8e985",
+    "tb/tb_music_player.sv": "8d21d7889aa690c8986ecb3f138098f9aee7dd919fa1c62119dbb30b90979ca3",
+    "tb/tb_peripherals.sv": "9a9dbaf12244fe8ca1839b5b5471092a90efcbb965396f0b247e9b47e7261518",
+    "tb/tb_student_music_top.sv": "9db480d2db00fe70ecd28c8049a26718edd4accaaa8e5e14806a16c246a7e046",
+    "tb/tb_tone_generator.sv": "f89d809b4ab326999ebc25ef8f0c7add14d8e1c9178971c7bbfb506a1f747a81",
+    "constraints/player.adc": "cb1c3ee4270321a0e4a385ae9d76b78b8bcbdbc1294ac61ad52d6734ae1834ce",
+    "constraints/player.sdc": "9399044ec966b1786bc0866fb73736e40cf389d9e5cbe5bdae66643c154a2ea8",
+    "project/build.tcl": "69e5035390d61d1fa160e092e3a1b89b632dd628982ac0ca1c1467b9c2d0af71",
+    "tools/export_audio.py": "1ce790f52ce0c06ca987407a74ce1e7cc344dcc4f7e3b28846b5871ac0629780",
+    "tools/render_waveforms.py": "57751125a480a34108fcc2bc058a4e1c8f4b4f6bed950001fcd288def8d9b385",
+    "tools/run_sim.ps1": "4b076bddaa2ae9f3a615c562afd476504663c4f0615f0ab1bfb8ddb398a06424",
+    "tools/run_td.ps1": "82f094a33b89a2d3042bd95fe5cca4265eef60096f44f51ed004d1b0c8e69ab0"
+  },
+  "implementation": {
+    "LUT": 445,
+    "registers": 174,
+    "LE": 453,
+    "IO": 21,
+    "setup_WNS_ns": 5.694,
+    "hold_WNS_ns": 0.181,
+    "setup_TNS_ns": 0,
+    "hold_TNS_ns": 0,
+    "violated_endpoints": 0,
+    "estimated_Fmax_MHz": 69.901,
+    "STA_coverage_percent": 99.55,
+    "bit_file": "release/student_music_top.bit",
+    "bit_bytes": 629637,
+    "bit_sha256": "e4ca4ac1b7a67dc03219e39772a8fe00e6830489acd1cd10947502c5ffeb476e"
+  },
+  "hardware_status": "Not tested; no board available",
+  "evidence_sha256": {
+    "docs/evidence/simulation_all.log": "c76ae2442fdc6021f0e6057a1328cc889c2147fc2e011a64301cd9294bc8ac23",
+    "docs/evidence/tb_music_nominal/compile.log": "9a3d1c3e1fbd18827c2bae83d0283729f6ffcea5b5d1ce04e9eb13822a284a90",
+    "docs/evidence/tb_music_nominal/elaborate.log": "8cd4b08adcea98098f2850b4182ea71703622b1da33e72fad73627def0a5f651",
+    "docs/evidence/tb_music_nominal/simulate.log": "003cd3dec10a78ae344b86c4b5f916b875d45fe21bb8ebbc91873913999f94da",
+    "docs/evidence/tb_music_nominal/waveform.vcd": "542794b8d4374c1ea9aa56d743b20a3539ca94043ef37aa6ba7d39e53e285165",
+    "docs/evidence/tb_music_player/compile.log": "d25df2904999d49733c41ae379d854299fd23bbc2953c1ac66381f8a6ae80735",
+    "docs/evidence/tb_music_player/elaborate.log": "2f8f479b1838d37efbdc5fa498060b0cdebfa7291463f48d66676520dbd181ed",
+    "docs/evidence/tb_music_player/simulate.log": "9074397e71d4e2f8d1362d8a755ce6be5f38aabe4ad361d00069fb87a8d2c27f",
+    "docs/evidence/tb_music_player/waveform.vcd": "5d1b6b92a93c5d846775178b2decb4f57a5527896540418e8a2ce72107015966",
+    "docs/evidence/tb_peripherals/compile.log": "d9dcdd6b6f24ce5258c2b60b7eed7f8b4cc989c6844a83afee24386e08a94a0d",
+    "docs/evidence/tb_peripherals/elaborate.log": "9053a820aa6789d8d7f5267a209745429d1b96f6a1c8399584d02beed0447538",
+    "docs/evidence/tb_peripherals/simulate.log": "0d21f748bb90a8a1da61479ad66f1899d67e5cd55dbb5979d714839b324ae192",
+    "docs/evidence/tb_peripherals/waveform.vcd": "ec59431086a0b95bf9e0b7c722b85e69a05c66c7f12c2a870d9d80946d453760",
+    "docs/evidence/tb_student_music_top/compile.log": "82e1c68dcc5b518c3f5af848cfde7bd59d0183166bf00cf1778e23d5001fb41c",
+    "docs/evidence/tb_student_music_top/elaborate.log": "12d03b18cac5e264e994cff456d3ff6430943c66c70eacd3b123a2f3155d78f1",
+    "docs/evidence/tb_student_music_top/simulate.log": "f8a67a24ee459e766c376c9c21f9adf559c70f54fa664f49c402b3e0e42da89b",
+    "docs/evidence/tb_student_music_top/waveform.vcd": "237ffd9e97dbc0cd4c1706f6d493b54ad40655db4cfed6a00ea0415c9d529a06",
+    "docs/evidence/tb_tone_generator/compile.log": "ed00a20b9ead745617826bbd0e656bc3709a159120e61d6bcf7378ffbacbcc66",
+    "docs/evidence/tb_tone_generator/elaborate.log": "c7834635e41ebabec9e05ef87c5884bdb43f58e222f80a31c45982d137f2aa2d",
+    "docs/evidence/tb_tone_generator/simulate.log": "61dfdcf1f525dd8988593a996a2fa38d82c05262ef0a1a5c9551948274fabb96",
+    "docs/evidence/tb_tone_generator/waveform.vcd": "7c61a3663e2f67b1c7497afd9630f6df597bc4a03bdc9261cf24e56d18cffe2c",
+    "docs/evidence/td/clocks.txt": "656e9d9145f76b1e635287e90c412f5472c1cbb40412d02350680adf20b95393",
+    "docs/evidence/td/console.log": "c8f7cb095ba8d2a8ef08664b6ac05409964c0c92cb458f31f70006fa7aa98033",
+    "docs/evidence/td/implementation.area": "223b9adf3acfb917cc2c69df5122d61c99cb2b001fa51e7e5b971c515096a352",
+    "docs/evidence/td/implementation.status": "ace3bc3a63c8416398e92b4e0061f7601f22085fa8f93367a133883c4e77c63d",
+    "docs/evidence/td/implementation.timing": "03e3e9be239ff04045515860f41efbc70059badb5686d04ae27a601902fe3509",
+    "docs/evidence/td/route.qor": "a262491553c9856fba4aff90713e1f2265c2e2eb938e356f66fc5523eedf6bdd"
+  }
+}

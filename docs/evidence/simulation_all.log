@@ -1,0 +1,351 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/key_filter.v" into library work
+INFO: [VRFC 10-311] analyzing module key_filter
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/music_player.v" into library work
+INFO: [VRFC 10-311] analyzing module music_player
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/reset_sync.v" into library work
+INFO: [VRFC 10-311] analyzing module reset_sync
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/rgb_pitch.v" into library work
+INFO: [VRFC 10-311] analyzing module rgb_pitch
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/sevenseg_scan.v" into library work
+INFO: [VRFC 10-311] analyzing module sevenseg_scan
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/student_music_top.v" into library work
+INFO: [VRFC 10-311] analyzing module student_music_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/tone_generator.v" into library work
+INFO: [VRFC 10-311] analyzing module tone_generator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/tb/tb_music_nominal.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_music_nominal
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe tb_music_nominal -debug typical -mt off -s tb_music_nominal 
+Turned off multi-threading.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.music_player_default
+Compiling module work.tb_music_nominal
+Built simulation snapshot tb_music_nominal
+
+****** xsim v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_music_nominal/xsim_script.tcl
+# xsim {tb_music_nominal} -autoloadwcfg -tclbatch {run.tcl}
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source run.tcl
+## open_vcd waveform.vcd
+## if {[llength [get_objects -quiet /tb_music_nominal/rst_n]] > 0} {log_vcd /tb_music_nominal/rst_n}
+## if {[llength [get_objects -quiet /tb_music_nominal/reset_n]] > 0} {log_vcd /tb_music_nominal/reset_n}
+## if {[llength [get_objects -quiet /tb_music_nominal/async_rst_n]] > 0} {log_vcd /tb_music_nominal/async_rst_n}
+## if {[llength [get_objects -quiet /tb_music_nominal/synced_rst_n]] > 0} {log_vcd /tb_music_nominal/synced_rst_n}
+## if {[llength [get_objects -quiet /tb_music_nominal/key_n]] > 0} {log_vcd /tb_music_nominal/key_n}
+## if {[llength [get_objects -quiet /tb_music_nominal/restart]] > 0} {log_vcd /tb_music_nominal/restart}
+## if {[llength [get_objects -quiet /tb_music_nominal/press]] > 0} {log_vcd /tb_music_nominal/press}
+## if {[llength [get_objects -quiet /tb_music_nominal/track]] > 0} {log_vcd /tb_music_nominal/track}
+## if {[llength [get_objects -quiet /tb_music_nominal/note]] > 0} {log_vcd /tb_music_nominal/note}
+## if {[llength [get_objects -quiet /tb_music_nominal/gate]] > 0} {log_vcd /tb_music_nominal/gate}
+## if {[llength [get_objects -quiet /tb_music_nominal/step_index]] > 0} {log_vcd /tb_music_nominal/step_index}
+## if {[llength [get_objects -quiet /tb_music_nominal/loop_pulse]] > 0} {log_vcd /tb_music_nominal/loop_pulse}
+## if {[llength [get_objects -quiet /tb_music_nominal/beep]] > 0} {log_vcd /tb_music_nominal/beep}
+## if {[llength [get_objects -quiet /tb_music_nominal/digits]] > 0} {log_vcd /tb_music_nominal/digits}
+## if {[llength [get_objects -quiet /tb_music_nominal/seg_n]] > 0} {log_vcd /tb_music_nominal/seg_n}
+## if {[llength [get_objects -quiet /tb_music_nominal/digit_en]] > 0} {log_vcd /tb_music_nominal/digit_en}
+## if {[llength [get_objects -quiet /tb_music_nominal/rgb]] > 0} {log_vcd /tb_music_nominal/rgb}
+## if {[llength [get_objects -quiet /tb_music_nominal/rgb_low]] > 0} {log_vcd /tb_music_nominal/rgb_low}
+## if {[llength [get_objects -quiet /tb_music_nominal/rgb_high]] > 0} {log_vcd /tb_music_nominal/rgb_high}
+## run all
+PASS tb_music_nominal: default 50 MHz constants and short white-box boundary windows; not a full 10-second run
+$finish called at time : 2551 ns : File "Z:/tb/tb_music_nominal.sv" Line 86
+## close_vcd
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:40:55 2026...
+VERIFIED tb_music_nominal
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/key_filter.v" into library work
+INFO: [VRFC 10-311] analyzing module key_filter
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/music_player.v" into library work
+INFO: [VRFC 10-311] analyzing module music_player
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/reset_sync.v" into library work
+INFO: [VRFC 10-311] analyzing module reset_sync
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/rgb_pitch.v" into library work
+INFO: [VRFC 10-311] analyzing module rgb_pitch
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/sevenseg_scan.v" into library work
+INFO: [VRFC 10-311] analyzing module sevenseg_scan
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/student_music_top.v" into library work
+INFO: [VRFC 10-311] analyzing module student_music_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/tone_generator.v" into library work
+INFO: [VRFC 10-311] analyzing module tone_generator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/tb/tb_music_player.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_music_player
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe tb_music_player -debug typical -mt off -s tb_music_player 
+Turned off multi-threading.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.music_player(CLK_HZ=8000)
+Compiling module work.tb_music_player
+Built simulation snapshot tb_music_player
+
+****** xsim v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_music_player/xsim_script.tcl
+# xsim {tb_music_player} -autoloadwcfg -tclbatch {run.tcl}
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source run.tcl
+## open_vcd waveform.vcd
+## if {[llength [get_objects -quiet /tb_music_player/rst_n]] > 0} {log_vcd /tb_music_player/rst_n}
+## if {[llength [get_objects -quiet /tb_music_player/reset_n]] > 0} {log_vcd /tb_music_player/reset_n}
+## if {[llength [get_objects -quiet /tb_music_player/async_rst_n]] > 0} {log_vcd /tb_music_player/async_rst_n}
+## if {[llength [get_objects -quiet /tb_music_player/synced_rst_n]] > 0} {log_vcd /tb_music_player/synced_rst_n}
+## if {[llength [get_objects -quiet /tb_music_player/key_n]] > 0} {log_vcd /tb_music_player/key_n}
+## if {[llength [get_objects -quiet /tb_music_player/restart]] > 0} {log_vcd /tb_music_player/restart}
+## if {[llength [get_objects -quiet /tb_music_player/press]] > 0} {log_vcd /tb_music_player/press}
+## if {[llength [get_objects -quiet /tb_music_player/track]] > 0} {log_vcd /tb_music_player/track}
+## if {[llength [get_objects -quiet /tb_music_player/note]] > 0} {log_vcd /tb_music_player/note}
+## if {[llength [get_objects -quiet /tb_music_player/gate]] > 0} {log_vcd /tb_music_player/gate}
+## if {[llength [get_objects -quiet /tb_music_player/step_index]] > 0} {log_vcd /tb_music_player/step_index}
+## if {[llength [get_objects -quiet /tb_music_player/loop_pulse]] > 0} {log_vcd /tb_music_player/loop_pulse}
+## if {[llength [get_objects -quiet /tb_music_player/beep]] > 0} {log_vcd /tb_music_player/beep}
+## if {[llength [get_objects -quiet /tb_music_player/digits]] > 0} {log_vcd /tb_music_player/digits}
+## if {[llength [get_objects -quiet /tb_music_player/seg_n]] > 0} {log_vcd /tb_music_player/seg_n}
+## if {[llength [get_objects -quiet /tb_music_player/digit_en]] > 0} {log_vcd /tb_music_player/digit_en}
+## if {[llength [get_objects -quiet /tb_music_player/rgb]] > 0} {log_vcd /tb_music_player/rgb}
+## if {[llength [get_objects -quiet /tb_music_player/rgb_low]] > 0} {log_vcd /tb_music_player/rgb_low}
+## if {[llength [get_objects -quiet /tb_music_player/rgb_high]] > 0} {log_vcd /tb_music_player/rgb_high}
+## run all
+PASS tb_music_player: three tracks, two exact 10-second loops each, rests and restart
+$finish called at time : 4861201 ns : File "Z:/tb/tb_music_player.sv" Line 94
+## close_vcd
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:41:00 2026...
+VERIFIED tb_music_player
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/key_filter.v" into library work
+INFO: [VRFC 10-311] analyzing module key_filter
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/music_player.v" into library work
+INFO: [VRFC 10-311] analyzing module music_player
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/reset_sync.v" into library work
+INFO: [VRFC 10-311] analyzing module reset_sync
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/rgb_pitch.v" into library work
+INFO: [VRFC 10-311] analyzing module rgb_pitch
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/sevenseg_scan.v" into library work
+INFO: [VRFC 10-311] analyzing module sevenseg_scan
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/student_music_top.v" into library work
+INFO: [VRFC 10-311] analyzing module student_music_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/tone_generator.v" into library work
+INFO: [VRFC 10-311] analyzing module tone_generator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/tb/tb_peripherals.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_peripherals
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe tb_peripherals -debug typical -mt off -s tb_peripherals 
+Turned off multi-threading.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.reset_sync
+Compiling module work.key_filter(CLK_HZ=1000,DEBOUNCE_...
+Compiling module work.sevenseg_scan(CLK_HZ=40000)
+Compiling module work.rgb_pitch(CLK_HZ=256000)
+Compiling module work.rgb_pitch(CLK_HZ=256000,ACTIVE_L...
+Compiling module work.tb_peripherals
+Built simulation snapshot tb_peripherals
+
+****** xsim v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_peripherals/xsim_script.tcl
+# xsim {tb_peripherals} -autoloadwcfg -tclbatch {run.tcl}
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source run.tcl
+## open_vcd waveform.vcd
+## if {[llength [get_objects -quiet /tb_peripherals/rst_n]] > 0} {log_vcd /tb_peripherals/rst_n}
+## if {[llength [get_objects -quiet /tb_peripherals/reset_n]] > 0} {log_vcd /tb_peripherals/reset_n}
+## if {[llength [get_objects -quiet /tb_peripherals/async_rst_n]] > 0} {log_vcd /tb_peripherals/async_rst_n}
+## if {[llength [get_objects -quiet /tb_peripherals/synced_rst_n]] > 0} {log_vcd /tb_peripherals/synced_rst_n}
+## if {[llength [get_objects -quiet /tb_peripherals/key_n]] > 0} {log_vcd /tb_peripherals/key_n}
+## if {[llength [get_objects -quiet /tb_peripherals/restart]] > 0} {log_vcd /tb_peripherals/restart}
+## if {[llength [get_objects -quiet /tb_peripherals/press]] > 0} {log_vcd /tb_peripherals/press}
+## if {[llength [get_objects -quiet /tb_peripherals/track]] > 0} {log_vcd /tb_peripherals/track}
+## if {[llength [get_objects -quiet /tb_peripherals/note]] > 0} {log_vcd /tb_peripherals/note}
+## if {[llength [get_objects -quiet /tb_peripherals/gate]] > 0} {log_vcd /tb_peripherals/gate}
+## if {[llength [get_objects -quiet /tb_peripherals/step_index]] > 0} {log_vcd /tb_peripherals/step_index}
+## if {[llength [get_objects -quiet /tb_peripherals/loop_pulse]] > 0} {log_vcd /tb_peripherals/loop_pulse}
+## if {[llength [get_objects -quiet /tb_peripherals/beep]] > 0} {log_vcd /tb_peripherals/beep}
+## if {[llength [get_objects -quiet /tb_peripherals/digits]] > 0} {log_vcd /tb_peripherals/digits}
+## if {[llength [get_objects -quiet /tb_peripherals/seg_n]] > 0} {log_vcd /tb_peripherals/seg_n}
+## if {[llength [get_objects -quiet /tb_peripherals/digit_en]] > 0} {log_vcd /tb_peripherals/digit_en}
+## if {[llength [get_objects -quiet /tb_peripherals/rgb]] > 0} {log_vcd /tb_peripherals/rgb}
+## if {[llength [get_objects -quiet /tb_peripherals/rgb_low]] > 0} {log_vcd /tb_peripherals/rgb_low}
+## if {[llength [get_objects -quiet /tb_peripherals/rgb_high]] > 0} {log_vcd /tb_peripherals/rgb_high}
+## run all
+PASS tb_peripherals: reset synchronizer, key bounce/hold/rearm, all BCD codes, scan blanking and RGB PWM
+$finish called at time : 28679 ns : File "Z:/tb/tb_peripherals.sv" Line 180
+## close_vcd
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:41:04 2026...
+VERIFIED tb_peripherals
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/key_filter.v" into library work
+INFO: [VRFC 10-311] analyzing module key_filter
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/music_player.v" into library work
+INFO: [VRFC 10-311] analyzing module music_player
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/reset_sync.v" into library work
+INFO: [VRFC 10-311] analyzing module reset_sync
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/rgb_pitch.v" into library work
+INFO: [VRFC 10-311] analyzing module rgb_pitch
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/sevenseg_scan.v" into library work
+INFO: [VRFC 10-311] analyzing module sevenseg_scan
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/student_music_top.v" into library work
+INFO: [VRFC 10-311] analyzing module student_music_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/tone_generator.v" into library work
+INFO: [VRFC 10-311] analyzing module tone_generator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/tb/tb_student_music_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_student_music_top
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe tb_student_music_top -debug typical -mt off -s tb_student_music_top 
+Turned off multi-threading.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.reset_sync
+Compiling module work.key_filter(CLK_HZ=8000)
+Compiling module work.music_player(CLK_HZ=8000)
+Compiling module work.tone_generator(CLK_HZ=8000)
+Compiling module work.sevenseg_scan(CLK_HZ=8000)
+Compiling module work.rgb_pitch(CLK_HZ=8000)
+Compiling module work.student_music_top(CLK_HZ=8000)
+Compiling module work.tb_student_music_top
+Built simulation snapshot tb_student_music_top
+
+****** xsim v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_student_music_top/xsim_script.tcl
+# xsim {tb_student_music_top} -autoloadwcfg -tclbatch {run.tcl}
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source run.tcl
+## open_vcd waveform.vcd
+## if {[llength [get_objects -quiet /tb_student_music_top/rst_n]] > 0} {log_vcd /tb_student_music_top/rst_n}
+## if {[llength [get_objects -quiet /tb_student_music_top/reset_n]] > 0} {log_vcd /tb_student_music_top/reset_n}
+## if {[llength [get_objects -quiet /tb_student_music_top/async_rst_n]] > 0} {log_vcd /tb_student_music_top/async_rst_n}
+## if {[llength [get_objects -quiet /tb_student_music_top/synced_rst_n]] > 0} {log_vcd /tb_student_music_top/synced_rst_n}
+## if {[llength [get_objects -quiet /tb_student_music_top/key_n]] > 0} {log_vcd /tb_student_music_top/key_n}
+## if {[llength [get_objects -quiet /tb_student_music_top/restart]] > 0} {log_vcd /tb_student_music_top/restart}
+## if {[llength [get_objects -quiet /tb_student_music_top/press]] > 0} {log_vcd /tb_student_music_top/press}
+## if {[llength [get_objects -quiet /tb_student_music_top/track]] > 0} {log_vcd /tb_student_music_top/track}
+## if {[llength [get_objects -quiet /tb_student_music_top/note]] > 0} {log_vcd /tb_student_music_top/note}
+## if {[llength [get_objects -quiet /tb_student_music_top/gate]] > 0} {log_vcd /tb_student_music_top/gate}
+## if {[llength [get_objects -quiet /tb_student_music_top/step_index]] > 0} {log_vcd /tb_student_music_top/step_index}
+## if {[llength [get_objects -quiet /tb_student_music_top/loop_pulse]] > 0} {log_vcd /tb_student_music_top/loop_pulse}
+## if {[llength [get_objects -quiet /tb_student_music_top/beep]] > 0} {log_vcd /tb_student_music_top/beep}
+## if {[llength [get_objects -quiet /tb_student_music_top/digits]] > 0} {log_vcd /tb_student_music_top/digits}
+## if {[llength [get_objects -quiet /tb_student_music_top/seg_n]] > 0} {log_vcd /tb_student_music_top/seg_n}
+## if {[llength [get_objects -quiet /tb_student_music_top/digit_en]] > 0} {log_vcd /tb_student_music_top/digit_en}
+## if {[llength [get_objects -quiet /tb_student_music_top/rgb]] > 0} {log_vcd /tb_student_music_top/rgb}
+## if {[llength [get_objects -quiet /tb_student_music_top/rgb_low]] > 0} {log_vcd /tb_student_music_top/rgb_low}
+## if {[llength [get_objects -quiet /tb_student_music_top/rgb_high]] > 0} {log_vcd /tb_student_music_top/rgb_high}
+## log_vcd /tb_student_music_top/dut/track
+## log_vcd /tb_student_music_top/dut/note
+## log_vcd /tb_student_music_top/dut/gate
+## log_vcd /tb_student_music_top/dut/step_index
+## log_vcd /tb_student_music_top/dut/loop_pulse
+## log_vcd /tb_student_music_top/dut/digits
+## log_vcd /tb_student_music_top/dut/restart
+## log_vcd /tb_student_music_top/dut/press
+## log_vcd /tb_student_music_top/dut/rst_n
+## run all
+PASS tb_student_music_top: debounce, selection, scan, RGB, restart, reset
+$finish called at time : 192107 ns : File "Z:/tb/tb_student_music_top.sv" Line 133
+## close_vcd
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:41:08 2026...
+VERIFIED tb_student_music_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/key_filter.v" into library work
+INFO: [VRFC 10-311] analyzing module key_filter
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/music_player.v" into library work
+INFO: [VRFC 10-311] analyzing module music_player
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/reset_sync.v" into library work
+INFO: [VRFC 10-311] analyzing module reset_sync
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/rgb_pitch.v" into library work
+INFO: [VRFC 10-311] analyzing module rgb_pitch
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/sevenseg_scan.v" into library work
+INFO: [VRFC 10-311] analyzing module sevenseg_scan
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/student_music_top.v" into library work
+INFO: [VRFC 10-311] analyzing module student_music_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/rtl/tone_generator.v" into library work
+INFO: [VRFC 10-311] analyzing module tone_generator
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "Z:/tb/tb_tone_generator.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_tone_generator
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe tb_tone_generator -debug typical -mt off -s tb_tone_generator 
+Turned off multi-threading.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.tone_generator_default
+Compiling module work.tb_tone_generator
+Built simulation snapshot tb_tone_generator
+
+****** xsim v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_tone_generator/xsim_script.tcl
+# xsim {tb_tone_generator} -autoloadwcfg -tclbatch {run.tcl}
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source run.tcl
+## open_vcd waveform.vcd
+## if {[llength [get_objects -quiet /tb_tone_generator/rst_n]] > 0} {log_vcd /tb_tone_generator/rst_n}
+## if {[llength [get_objects -quiet /tb_tone_generator/reset_n]] > 0} {log_vcd /tb_tone_generator/reset_n}
+## if {[llength [get_objects -quiet /tb_tone_generator/async_rst_n]] > 0} {log_vcd /tb_tone_generator/async_rst_n}
+## if {[llength [get_objects -quiet /tb_tone_generator/synced_rst_n]] > 0} {log_vcd /tb_tone_generator/synced_rst_n}
+## if {[llength [get_objects -quiet /tb_tone_generator/key_n]] > 0} {log_vcd /tb_tone_generator/key_n}
+## if {[llength [get_objects -quiet /tb_tone_generator/restart]] > 0} {log_vcd /tb_tone_generator/restart}
+## if {[llength [get_objects -quiet /tb_tone_generator/press]] > 0} {log_vcd /tb_tone_generator/press}
+## if {[llength [get_objects -quiet /tb_tone_generator/track]] > 0} {log_vcd /tb_tone_generator/track}
+## if {[llength [get_objects -quiet /tb_tone_generator/note]] > 0} {log_vcd /tb_tone_generator/note}
+## if {[llength [get_objects -quiet /tb_tone_generator/gate]] > 0} {log_vcd /tb_tone_generator/gate}
+## if {[llength [get_objects -quiet /tb_tone_generator/step_index]] > 0} {log_vcd /tb_tone_generator/step_index}
+## if {[llength [get_objects -quiet /tb_tone_generator/loop_pulse]] > 0} {log_vcd /tb_tone_generator/loop_pulse}
+## if {[llength [get_objects -quiet /tb_tone_generator/beep]] > 0} {log_vcd /tb_tone_generator/beep}
+## if {[llength [get_objects -quiet /tb_tone_generator/digits]] > 0} {log_vcd /tb_tone_generator/digits}
+## if {[llength [get_objects -quiet /tb_tone_generator/seg_n]] > 0} {log_vcd /tb_tone_generator/seg_n}
+## if {[llength [get_objects -quiet /tb_tone_generator/digit_en]] > 0} {log_vcd /tb_tone_generator/digit_en}
+## if {[llength [get_objects -quiet /tb_tone_generator/rgb]] > 0} {log_vcd /tb_tone_generator/rgb}
+## if {[llength [get_objects -quiet /tb_tone_generator/rgb_low]] > 0} {log_vcd /tb_tone_generator/rgb_low}
+## if {[llength [get_objects -quiet /tb_tone_generator/rgb_high]] > 0} {log_vcd /tb_tone_generator/rgb_high}
+## run 10 ms
+## close_vcd
+## run all
+PASS tb_tone_generator: all 15 note periods at 50 MHz, mute, invalid note, restart and reset
+$finish called at time : 94999274 ns : File "Z:/tb/tb_tone_generator.sv" Line 91
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:41:16 2026...
+VERIFIED tb_tone_generator
+ALL_TESTS_PASS: 5 benches

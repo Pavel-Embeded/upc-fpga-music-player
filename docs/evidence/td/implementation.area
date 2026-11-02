@@ -1,0 +1,90 @@
+standard
+***Report Model: student_music_top Device: EG4X20BG256***
+
+IO Statistics
+#IO                        21   out of    188   11.17%
+  #input                    5
+  #output                  16
+  #inout                    0
+
+Utilization Statistics
+#lut                      445   out of  19600    2.27%
+#reg                      174   out of  19600    0.89%
+#le                       453
+  #lut only               279   out of    453   61.59%
+  #reg only                 8   out of    453    1.77%
+  #lut&reg                166   out of    453   36.64%
+#bram                       0   out of     64    0.00%
+  #bram9k                   0
+  #fifo9k                   0
+#bram32k                    0   out of     16    0.00%
+#dsp                        0   out of     29    0.00%
+#pad                       21   out of    188   11.17%
+#pll                        0   out of      4    0.00%
+#gclk                       0   out of     16    0.00%
+
+
+Detailed IO Report
+
+     Name        Direction    Location    IOStandard    IOType    DriveStrength    PullType    PackReg  
+      clk          INPUT         T8        LVCMOS33      PAD           N/A          PULLUP      NONE    
+   key_n[2]        INPUT         E3        LVCMOS33      PAD           N/A          PULLUP      NONE    
+   key_n[1]        INPUT         E4        LVCMOS33      PAD           N/A          PULLUP      NONE    
+   key_n[0]        INPUT         D3        LVCMOS33      PAD           N/A          PULLUP      NONE    
+    reset_n        INPUT         C3        LVCMOS33      PAD           N/A          PULLUP      NONE    
+     beep         OUTPUT         P7        LVCMOS33      PAD            8            NONE       NONE    
+  digit_en[3]     OUTPUT        M14        LVCMOS33      PAD            8            NONE       NONE    
+  digit_en[2]     OUTPUT        L13        LVCMOS33      PAD            8            NONE       NONE    
+  digit_en[1]     OUTPUT        L14        LVCMOS33      PAD            8            NONE       NONE    
+  digit_en[0]     OUTPUT        K12        LVCMOS33      PAD            8            NONE       NONE    
+    rgb[2]        OUTPUT        M12        LVCMOS33      PAD            8            NONE       NONE    
+    rgb[1]        OUTPUT        N12        LVCMOS33      PAD            8            NONE       NONE    
+    rgb[0]        OUTPUT        P12        LVCMOS33      PAD            8            NONE       NONE    
+   seg_n[7]       OUTPUT         P9        LVCMOS33      PAD            8            NONE       NONE    
+   seg_n[6]       OUTPUT         M9        LVCMOS33      PAD            8            NONE       NONE    
+   seg_n[5]       OUTPUT         N8        LVCMOS33      PAD            8            NONE       NONE    
+   seg_n[4]       OUTPUT        M10        LVCMOS33      PAD            8            NONE       NONE    
+   seg_n[3]       OUTPUT        L10        LVCMOS33      PAD            8            NONE       NONE    
+   seg_n[2]       OUTPUT         N9        LVCMOS33      PAD            8            NONE       NONE    
+   seg_n[1]       OUTPUT         L7        LVCMOS33      PAD            8            NONE       NONE    
+   seg_n[0]       OUTPUT         P8        LVCMOS33      PAD            8            NONE       NONE    
+
+Report Clock Domain Luts:
+
+------------------------------------------------------------------------------------------------------------
+  Index   |  Name   |  Frequency   |  LUT As Logic   |  LUT As Shifter   |  LUT As Dram   |  BRAM   |  DSP
+------------------------------------------------------------------------------------------------------------
+  #1      |  clk50  |  50MHz       |  214            |  0                |  0             |  0      |  0
+------------------------------------------------------------------------------------------------------------
+
+Clock Resource Statistics
+Index     ClockNet     Type               DriverType         Driver          Fanout
+#1        clk_dup_1    Global             io                 clk_syn_2.di    108
+
+Report Hierarchy Area:
++-----------------------------------------------------------------------------------------+
+|Instance        |Module            |le      |lut     |ripple  |seq     |bram    |dsp     |
++-----------------------------------------------------------------------------------------+
+|top             |student_music_top |453     |374     |71      |174     |0       |0       |
+|  keys[0]$u_key |key_filter        |40      |33      |5       |23      |0       |0       |
+|  keys[1]$u_key |key_filter        |41      |34      |5       |23      |0       |0       |
+|  keys[2]$u_key |key_filter        |41      |34      |5       |23      |0       |0       |
+|  u_display     |sevenseg_scan     |54      |46      |8       |23      |0       |0       |
+|  u_music       |music_player      |79      |57      |22      |26      |0       |0       |
+|  u_rgb         |rgb_pitch         |41      |26      |15      |16      |0       |0       |
+|  u_tone        |tone_generator    |146     |135     |11      |35      |0       |0       |
+|  u_reset       |reset_sync        |2       |0       |0       |2       |0       |0       |
++-----------------------------------------------------------------------------------------+
+
+
+DataNet Average Fanout:
+
+   Index     Fanout     Nets  
+    #1          1       270   
+    #2          2       143   
+    #3          3        43   
+    #4          4        8    
+    #5        5-10       16   
+    #6        11-50      23   
+    #7       101-500     1    
+  Average     2.75            

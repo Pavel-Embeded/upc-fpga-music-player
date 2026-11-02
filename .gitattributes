@@ -1,0 +1,22 @@
+* text=auto
+*.v text eol=lf
+*.sv text eol=lf
+*.adc text eol=lf
+*.sdc text eol=lf
+*.tcl text eol=lf
+*.ps1 text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.docx binary
+*.png binary
+*.wav binary
+*.bit binary
+*.log -text
+*.vcd -text
+*.area -text
+*.timing -text
+*.status -text
+*.qor -text
+*.rpt -text
+*.vcd -diff
+docs/evidence/** -text linguist-generated=true

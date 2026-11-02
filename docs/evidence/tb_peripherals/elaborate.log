@@ -1,0 +1,16 @@
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe tb_peripherals -debug typical -mt off -s tb_peripherals 
+Turned off multi-threading.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.reset_sync
+Compiling module work.key_filter(CLK_HZ=1000,DEBOUNCE_...
+Compiling module work.sevenseg_scan(CLK_HZ=40000)
+Compiling module work.rgb_pitch(CLK_HZ=256000)
+Compiling module work.rgb_pitch(CLK_HZ=256000,ACTIVE_L...
+Compiling module work.tb_peripherals
+Built simulation snapshot tb_peripherals

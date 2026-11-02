@@ -1,0 +1,18 @@
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe tb_student_music_top -debug typical -mt off -s tb_student_music_top 
+Turned off multi-threading.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.reset_sync
+Compiling module work.key_filter(CLK_HZ=8000)
+Compiling module work.music_player(CLK_HZ=8000)
+Compiling module work.tone_generator(CLK_HZ=8000)
+Compiling module work.sevenseg_scan(CLK_HZ=8000)
+Compiling module work.rgb_pitch(CLK_HZ=8000)
+Compiling module work.student_music_top(CLK_HZ=8000)
+Compiling module work.tb_student_music_top
+Built simulation snapshot tb_student_music_top

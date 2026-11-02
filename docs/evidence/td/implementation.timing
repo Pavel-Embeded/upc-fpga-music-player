@@ -1,0 +1,1314 @@
+Created by          : Tang Dynasty v6.2.168116
+                    : Copyright (c) 2012-2025 Anlogic Inc.
+Generated           : Mon Nov  2 21:41:32 2026
+
+Top Model           : student_music_top
+Device              : EG4X20BG256
+Speed               : NA
+STA coverage        : 99.55%
+Constraint File     : Z:/constraints/player.sdc;
+Confidence          : Routed
+Check Corner        : Both (Slow and Fast)
+CRPR Enabled        : Yes
+Report Scheme       : 10 end point(s) per path group, 1 path(s) per end point
+
+
+Check Status
+-------------
+
+Corner   | Max      Min     
+------------------------------------
+Slow     | yes      yes     
+Fast     | yes      yes     
+
+
+Timing Status
+--------------------
+	SWNS: 5.694ns, STNS: 0.000ns
+	HWNS: 0.181ns, HTNS: 0.000ns
+	Period Check WNS: 0.000ns
+
+
+Clock Summary
+--------------------
+
+       Clock-Id:       C-Freq       Fanout   Clock-Name
+--------------------------------------------------------------------------------
+           clk0:       50.000          108   clk50
+--------------------------------------------------------------------------------
+
+       Name            Type         Rise(ns)   Fall(ns)          C-Period(ns)     C-Freq(MHz)          R-Period(ns)     R-Freq(MHz)         SWNS(ns)   STNS(ns)         HWNS(ns)   HTNS(ns)         Skew(ns)           Fanout        Max-Level        CC-From    CC-To
+       clk0           local            0.000     10.000                20.000          50.000                14.306          69.901            5.694      0.000            0.181      0.000            0.138              108               13             no       no
+
+Notes
+----------
+C-Period  :  constraint period
+C-Freq    :  constraint freq
+R-Period  :  report min period
+R-Freq    :  report fmax
+CC-From   :  has path(s) from cross-domain clock
+CC-To     :  has path(s) to cross-domain clock
+
+
+*   Clock R-Period data only takes intra-clock timing. SWNS/STNS/HWNS/HTNS take both intra-clock and inter-clock timing.
+*   If there is mismatch between R-Period and SWNS, check inter-clock timing of this clock as capture clock.
+*   SWNS/STNS/HWNS/HTNS of timing exception (SMCP/SMD) only counted in global Timing Status, not counted in Clock Summary.
+
+Intra clock domain timing
+--------------------------------------------------
+
+----------------------------------------------------------------------------------------------------
+Path Group     :     clk50 -> clk50
+Type           :     Self
+From Clock     :     clk50
+To Clock       :     clk50
+Min Period     :     14.306ns
+Fmax           :     69.901MHz
+
+Statistics:
+Max            : SWNS      5.694ns, STNS      0.000ns,         0 Viol Endpoints,       282 Total Endpoints,       913 Paths Analyzed
+Min            : HWNS      0.181ns, HTNS      0.000ns,         0 Viol Endpoints,       282 Total Endpoints,       913 Paths Analyzed
+----------------------------------------------------------------------------------------------------
+
+Max Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 5.694ns
+Begin Point         : u_tone/phase_count_b[16]_syn_269.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_tone/phase_count_reg[5]_syn_4.a[0] (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 20.000ns { clk50 rising@20.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 14.026ns (cell 5.318ns (37%), net 8.708ns (63%))
+Clock Skew          : 0.064ns
+Logic Level         : 12 ( LUT5=6  LUT4=3  LUT3=1  LUT2=1  ADDER=1 )
+Max Fanout          : 19
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.660          1.660          pin: clk_syn_2.di
+net (fo=108)                            2.062          3.722          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_b[16]_syn_269.clk
+launch edge                             0.000    r     3.722               
+--------------------------------------------------------------------  ---------------
+clk2q               x017y046z3          0.146    r     3.868          pin: u_tone/phase_count_b[16]_syn_269.q[0]
+net (fo=19)                             1.012          4.880          net: u_music/step_index[4],  Z:/rtl/music_player.v(12)
+                                                                      pin: u_tone/phase_count_b[16]_syn_215.b[1]
+LUT5                x019y047z3          0.431    f     5.311       1  pin: u_tone/phase_count_b[16]_syn_215.f[1]
+net (fo=12)                             0.893          6.204          net: u_tone/phase_count_b[16]_syn_4,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_310.d[1]
+LUT4                x020y045z1          0.205    r     6.409       2  pin: u_tone/phase_count_b[16]_syn_310.f[1]
+net (fo=1)                              0.456          6.865          net: u_tone/phase_count_b[16]_syn_41,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_314.a[0]
+LUT4                x021y046z0          0.408    f     7.273       3  pin: u_tone/phase_count_b[16]_syn_314.f[0]
+net (fo=1)                              0.594          7.867          net: u_tone/phase_count_b[16]_syn_47,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_245.a[1]
+LUT5                x020y046z2          0.424    f     8.291       4  pin: u_tone/phase_count_b[16]_syn_245.f[1]
+net (fo=1)                              0.456          8.747          net: u_tone/phase_count_b[16]_syn_53,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_279.d[0]
+LUT3                x019y045z2          0.262    r     9.009       5  pin: u_tone/phase_count_b[16]_syn_279.f[0]
+net (fo=7)                              1.079         10.088          net: u_music/sel0_syn_8[3],  Z:/rtl/music_player.v(25)
+                                                                      pin: u_rgb/duty_b1[2]_syn_4.d[0]
+LUT2                x017y041z3          0.262    r    10.350       6  pin: u_rgb/duty_b1[2]_syn_4.f[0]
+net (fo=15)                             1.263         11.613          net: u_tone/phase_count_b[16]_syn_85,  NOFILE(0)
+                                                                      pin: u_tone/sel0_syn_630.a[1]
+LUT4                x019y043z2          0.424    f    12.037       7  pin: u_tone/sel0_syn_630.f[1]
+net (fo=1)                              0.309         12.346          net: u_tone/sel0_syn_2[3],  Z:/rtl/tone_generator.v(30)
+                                                                      pin: u_tone/sub0_syn_56.a[0]
+ADDER               x019y044z0          0.823    f    13.169       8  pin: u_tone/sub0_syn_56.f[1]
+net (fo=1)                              0.459         13.628          net: u_tone/beep_b[4],  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_265.a[0]
+LUT5                x020y043z3          0.424    f    14.052       9  pin: u_tone/phase_count_b[16]_syn_265.f[0]
+net (fo=2)                              0.459         14.511          net: u_tone/phase_count_b[16]_syn_104,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_267.b[1]
+LUT5                x020y043z0          0.543    f    15.054      10  pin: u_tone/phase_count_b[16]_syn_267.fx[0]
+net (fo=1)                              0.625         15.679          net: u_tone/phase_count_b[16]_syn_112,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_262.a[0]
+LUT5                x020y041z2          0.424    f    16.103      11  pin: u_tone/phase_count_b[16]_syn_262.f[0]
+net (fo=18)                             1.103         17.206          net: u_tone/phase_count_b[16]_syn_123,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_reg[5]_syn_4.a[0]
+LUT5 (reg)          x022y039z3          0.542    f    17.748      12  net: u_tone/phase_count[6],  Z:/rtl/tone_generator.v(14)
+--------------------------------------------------------------------  ---------------
+Arrival                                               17.748               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.493          1.493          pin: clk_syn_2.di
+net (fo=108)                            1.853          3.346          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_reg[5]_syn_4.clk
+capture edge                           20.000    r    23.346               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         23.230               
+clock uncertainty                      -0.100         23.130               
+clock pessimism                         0.312         23.442               
+--------------------------------------------------------------------  ---------------
+Required                                              23.442               
+--------------------------------------------------------------------  ---------------
+Slack                                                  5.694               
+
+Slack               : 5.694ns
+Begin Point         : u_tone/phase_count_b[16]_syn_269.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_tone/phase_count_reg[5]_syn_4.a[1] (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 20.000ns { clk50 rising@20.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 14.026ns (cell 5.318ns (37%), net 8.708ns (63%))
+Clock Skew          : 0.064ns
+Logic Level         : 12 ( LUT5=6  LUT4=3  LUT3=1  LUT2=1  ADDER=1 )
+Max Fanout          : 19
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.660          1.660          pin: clk_syn_2.di
+net (fo=108)                            2.062          3.722          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_b[16]_syn_269.clk
+launch edge                             0.000    r     3.722               
+--------------------------------------------------------------------  ---------------
+clk2q               x017y046z3          0.146    r     3.868          pin: u_tone/phase_count_b[16]_syn_269.q[0]
+net (fo=19)                             1.012          4.880          net: u_music/step_index[4],  Z:/rtl/music_player.v(12)
+                                                                      pin: u_tone/phase_count_b[16]_syn_215.b[1]
+LUT5                x019y047z3          0.431    f     5.311       1  pin: u_tone/phase_count_b[16]_syn_215.f[1]
+net (fo=12)                             0.893          6.204          net: u_tone/phase_count_b[16]_syn_4,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_310.d[1]
+LUT4                x020y045z1          0.205    r     6.409       2  pin: u_tone/phase_count_b[16]_syn_310.f[1]
+net (fo=1)                              0.456          6.865          net: u_tone/phase_count_b[16]_syn_41,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_314.a[0]
+LUT4                x021y046z0          0.408    f     7.273       3  pin: u_tone/phase_count_b[16]_syn_314.f[0]
+net (fo=1)                              0.594          7.867          net: u_tone/phase_count_b[16]_syn_47,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_245.a[1]
+LUT5                x020y046z2          0.424    f     8.291       4  pin: u_tone/phase_count_b[16]_syn_245.f[1]
+net (fo=1)                              0.456          8.747          net: u_tone/phase_count_b[16]_syn_53,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_279.d[0]
+LUT3                x019y045z2          0.262    r     9.009       5  pin: u_tone/phase_count_b[16]_syn_279.f[0]
+net (fo=7)                              1.079         10.088          net: u_music/sel0_syn_8[3],  Z:/rtl/music_player.v(25)
+                                                                      pin: u_rgb/duty_b1[2]_syn_4.d[0]
+LUT2                x017y041z3          0.262    r    10.350       6  pin: u_rgb/duty_b1[2]_syn_4.f[0]
+net (fo=15)                             1.263         11.613          net: u_tone/phase_count_b[16]_syn_85,  NOFILE(0)
+                                                                      pin: u_tone/sel0_syn_630.a[1]
+LUT4                x019y043z2          0.424    f    12.037       7  pin: u_tone/sel0_syn_630.f[1]
+net (fo=1)                              0.309         12.346          net: u_tone/sel0_syn_2[3],  Z:/rtl/tone_generator.v(30)
+                                                                      pin: u_tone/sub0_syn_56.a[0]
+ADDER               x019y044z0          0.823    f    13.169       8  pin: u_tone/sub0_syn_56.f[1]
+net (fo=1)                              0.459         13.628          net: u_tone/beep_b[4],  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_265.a[0]
+LUT5                x020y043z3          0.424    f    14.052       9  pin: u_tone/phase_count_b[16]_syn_265.f[0]
+net (fo=2)                              0.459         14.511          net: u_tone/phase_count_b[16]_syn_104,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_267.b[1]
+LUT5                x020y043z0          0.543    f    15.054      10  pin: u_tone/phase_count_b[16]_syn_267.fx[0]
+net (fo=1)                              0.625         15.679          net: u_tone/phase_count_b[16]_syn_112,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_262.a[0]
+LUT5                x020y041z2          0.424    f    16.103      11  pin: u_tone/phase_count_b[16]_syn_262.f[0]
+net (fo=18)                             1.103         17.206          net: u_tone/phase_count_b[16]_syn_123,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_reg[5]_syn_4.a[1]
+LUT5 (reg)          x022y039z3          0.542    f    17.748      12  net: u_tone/phase_count[5],  Z:/rtl/tone_generator.v(14)
+--------------------------------------------------------------------  ---------------
+Arrival                                               17.748               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.493          1.493          pin: clk_syn_2.di
+net (fo=108)                            1.853          3.346          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_reg[5]_syn_4.clk
+capture edge                           20.000    r    23.346               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         23.230               
+clock uncertainty                      -0.100         23.130               
+clock pessimism                         0.312         23.442               
+--------------------------------------------------------------------  ---------------
+Required                                              23.442               
+--------------------------------------------------------------------  ---------------
+Slack                                                  5.694               
+
+Slack               : 5.707ns
+Begin Point         : u_tone/phase_count_b[16]_syn_269.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_tone/phase_count_reg[12]_syn_4.a[0] (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 20.000ns { clk50 rising@20.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 14.013ns (cell 5.318ns (37%), net 8.695ns (63%))
+Clock Skew          : 0.064ns
+Logic Level         : 12 ( LUT5=6  LUT4=3  LUT3=1  LUT2=1  ADDER=1 )
+Max Fanout          : 19
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.660          1.660          pin: clk_syn_2.di
+net (fo=108)                            2.062          3.722          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_b[16]_syn_269.clk
+launch edge                             0.000    r     3.722               
+--------------------------------------------------------------------  ---------------
+clk2q               x017y046z3          0.146    r     3.868          pin: u_tone/phase_count_b[16]_syn_269.q[0]
+net (fo=19)                             1.012          4.880          net: u_music/step_index[4],  Z:/rtl/music_player.v(12)
+                                                                      pin: u_tone/phase_count_b[16]_syn_215.b[1]
+LUT5                x019y047z3          0.431    f     5.311       1  pin: u_tone/phase_count_b[16]_syn_215.f[1]
+net (fo=12)                             0.893          6.204          net: u_tone/phase_count_b[16]_syn_4,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_310.d[1]
+LUT4                x020y045z1          0.205    r     6.409       2  pin: u_tone/phase_count_b[16]_syn_310.f[1]
+net (fo=1)                              0.456          6.865          net: u_tone/phase_count_b[16]_syn_41,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_314.a[0]
+LUT4                x021y046z0          0.408    f     7.273       3  pin: u_tone/phase_count_b[16]_syn_314.f[0]
+net (fo=1)                              0.594          7.867          net: u_tone/phase_count_b[16]_syn_47,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_245.a[1]
+LUT5                x020y046z2          0.424    f     8.291       4  pin: u_tone/phase_count_b[16]_syn_245.f[1]
+net (fo=1)                              0.456          8.747          net: u_tone/phase_count_b[16]_syn_53,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_279.d[0]
+LUT3                x019y045z2          0.262    r     9.009       5  pin: u_tone/phase_count_b[16]_syn_279.f[0]
+net (fo=7)                              1.079         10.088          net: u_music/sel0_syn_8[3],  Z:/rtl/music_player.v(25)
+                                                                      pin: u_rgb/duty_b1[2]_syn_4.d[0]
+LUT2                x017y041z3          0.262    r    10.350       6  pin: u_rgb/duty_b1[2]_syn_4.f[0]
+net (fo=15)                             1.263         11.613          net: u_tone/phase_count_b[16]_syn_85,  NOFILE(0)
+                                                                      pin: u_tone/sel0_syn_630.a[1]
+LUT4                x019y043z2          0.424    f    12.037       7  pin: u_tone/sel0_syn_630.f[1]
+net (fo=1)                              0.309         12.346          net: u_tone/sel0_syn_2[3],  Z:/rtl/tone_generator.v(30)
+                                                                      pin: u_tone/sub0_syn_56.a[0]
+ADDER               x019y044z0          0.823    f    13.169       8  pin: u_tone/sub0_syn_56.f[1]
+net (fo=1)                              0.459         13.628          net: u_tone/beep_b[4],  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_265.a[0]
+LUT5                x020y043z3          0.424    f    14.052       9  pin: u_tone/phase_count_b[16]_syn_265.f[0]
+net (fo=2)                              0.459         14.511          net: u_tone/phase_count_b[16]_syn_104,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_267.b[1]
+LUT5                x020y043z0          0.543    f    15.054      10  pin: u_tone/phase_count_b[16]_syn_267.fx[0]
+net (fo=1)                              0.625         15.679          net: u_tone/phase_count_b[16]_syn_112,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_262.a[0]
+LUT5                x020y041z2          0.424    f    16.103      11  pin: u_tone/phase_count_b[16]_syn_262.f[0]
+net (fo=18)                             1.090         17.193          net: u_tone/phase_count_b[16]_syn_123,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_reg[12]_syn_4.a[0]
+LUT5 (reg)          x023y039z3          0.542    f    17.735      12  net: u_tone/phase_count[13],  Z:/rtl/tone_generator.v(14)
+--------------------------------------------------------------------  ---------------
+Arrival                                               17.735               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.493          1.493          pin: clk_syn_2.di
+net (fo=108)                            1.853          3.346          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_reg[12]_syn_4.clk
+capture edge                           20.000    r    23.346               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         23.230               
+clock uncertainty                      -0.100         23.130               
+clock pessimism                         0.312         23.442               
+--------------------------------------------------------------------  ---------------
+Required                                              23.442               
+--------------------------------------------------------------------  ---------------
+Slack                                                  5.707               
+
+Slack               : 5.707ns
+Begin Point         : u_tone/phase_count_b[16]_syn_269.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_tone/phase_count_reg[12]_syn_4.a[1] (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 20.000ns { clk50 rising@20.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 14.013ns (cell 5.318ns (37%), net 8.695ns (63%))
+Clock Skew          : 0.064ns
+Logic Level         : 12 ( LUT5=6  LUT4=3  LUT3=1  LUT2=1  ADDER=1 )
+Max Fanout          : 19
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.660          1.660          pin: clk_syn_2.di
+net (fo=108)                            2.062          3.722          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_b[16]_syn_269.clk
+launch edge                             0.000    r     3.722               
+--------------------------------------------------------------------  ---------------
+clk2q               x017y046z3          0.146    r     3.868          pin: u_tone/phase_count_b[16]_syn_269.q[0]
+net (fo=19)                             1.012          4.880          net: u_music/step_index[4],  Z:/rtl/music_player.v(12)
+                                                                      pin: u_tone/phase_count_b[16]_syn_215.b[1]
+LUT5                x019y047z3          0.431    f     5.311       1  pin: u_tone/phase_count_b[16]_syn_215.f[1]
+net (fo=12)                             0.893          6.204          net: u_tone/phase_count_b[16]_syn_4,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_310.d[1]
+LUT4                x020y045z1          0.205    r     6.409       2  pin: u_tone/phase_count_b[16]_syn_310.f[1]
+net (fo=1)                              0.456          6.865          net: u_tone/phase_count_b[16]_syn_41,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_314.a[0]
+LUT4                x021y046z0          0.408    f     7.273       3  pin: u_tone/phase_count_b[16]_syn_314.f[0]
+net (fo=1)                              0.594          7.867          net: u_tone/phase_count_b[16]_syn_47,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_245.a[1]
+LUT5                x020y046z2          0.424    f     8.291       4  pin: u_tone/phase_count_b[16]_syn_245.f[1]
+net (fo=1)                              0.456          8.747          net: u_tone/phase_count_b[16]_syn_53,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_279.d[0]
+LUT3                x019y045z2          0.262    r     9.009       5  pin: u_tone/phase_count_b[16]_syn_279.f[0]
+net (fo=7)                              1.079         10.088          net: u_music/sel0_syn_8[3],  Z:/rtl/music_player.v(25)
+                                                                      pin: u_rgb/duty_b1[2]_syn_4.d[0]
+LUT2                x017y041z3          0.262    r    10.350       6  pin: u_rgb/duty_b1[2]_syn_4.f[0]
+net (fo=15)                             1.263         11.613          net: u_tone/phase_count_b[16]_syn_85,  NOFILE(0)
+                                                                      pin: u_tone/sel0_syn_630.a[1]
+LUT4                x019y043z2          0.424    f    12.037       7  pin: u_tone/sel0_syn_630.f[1]
+net (fo=1)                              0.309         12.346          net: u_tone/sel0_syn_2[3],  Z:/rtl/tone_generator.v(30)
+                                                                      pin: u_tone/sub0_syn_56.a[0]
+ADDER               x019y044z0          0.823    f    13.169       8  pin: u_tone/sub0_syn_56.f[1]
+net (fo=1)                              0.459         13.628          net: u_tone/beep_b[4],  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_265.a[0]
+LUT5                x020y043z3          0.424    f    14.052       9  pin: u_tone/phase_count_b[16]_syn_265.f[0]
+net (fo=2)                              0.459         14.511          net: u_tone/phase_count_b[16]_syn_104,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_267.b[1]
+LUT5                x020y043z0          0.543    f    15.054      10  pin: u_tone/phase_count_b[16]_syn_267.fx[0]
+net (fo=1)                              0.625         15.679          net: u_tone/phase_count_b[16]_syn_112,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_262.a[0]
+LUT5                x020y041z2          0.424    f    16.103      11  pin: u_tone/phase_count_b[16]_syn_262.f[0]
+net (fo=18)                             1.090         17.193          net: u_tone/phase_count_b[16]_syn_123,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_reg[12]_syn_4.a[1]
+LUT5 (reg)          x023y039z3          0.542    f    17.735      12  net: u_tone/phase_count[12],  Z:/rtl/tone_generator.v(14)
+--------------------------------------------------------------------  ---------------
+Arrival                                               17.735               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.493          1.493          pin: clk_syn_2.di
+net (fo=108)                            1.853          3.346          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_reg[12]_syn_4.clk
+capture edge                           20.000    r    23.346               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         23.230               
+clock uncertainty                      -0.100         23.130               
+clock pessimism                         0.312         23.442               
+--------------------------------------------------------------------  ---------------
+Required                                              23.442               
+--------------------------------------------------------------------  ---------------
+Slack                                                  5.707               
+
+Slack               : 5.735ns
+Begin Point         : u_tone/phase_count_b[16]_syn_269.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_tone/beep_reg_syn_8.a[0] (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 20.000ns { clk50 rising@20.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 13.985ns (cell 5.318ns (38%), net 8.667ns (62%))
+Clock Skew          : 0.064ns
+Logic Level         : 12 ( LUT5=6  LUT4=3  LUT3=1  LUT2=1  ADDER=1 )
+Max Fanout          : 19
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.660          1.660          pin: clk_syn_2.di
+net (fo=108)                            2.062          3.722          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_b[16]_syn_269.clk
+launch edge                             0.000    r     3.722               
+--------------------------------------------------------------------  ---------------
+clk2q               x017y046z3          0.146    r     3.868          pin: u_tone/phase_count_b[16]_syn_269.q[0]
+net (fo=19)                             1.012          4.880          net: u_music/step_index[4],  Z:/rtl/music_player.v(12)
+                                                                      pin: u_tone/phase_count_b[16]_syn_215.b[1]
+LUT5                x019y047z3          0.431    f     5.311       1  pin: u_tone/phase_count_b[16]_syn_215.f[1]
+net (fo=12)                             0.893          6.204          net: u_tone/phase_count_b[16]_syn_4,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_310.d[1]
+LUT4                x020y045z1          0.205    r     6.409       2  pin: u_tone/phase_count_b[16]_syn_310.f[1]
+net (fo=1)                              0.456          6.865          net: u_tone/phase_count_b[16]_syn_41,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_314.a[0]
+LUT4                x021y046z0          0.408    f     7.273       3  pin: u_tone/phase_count_b[16]_syn_314.f[0]
+net (fo=1)                              0.594          7.867          net: u_tone/phase_count_b[16]_syn_47,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_245.a[1]
+LUT5                x020y046z2          0.424    f     8.291       4  pin: u_tone/phase_count_b[16]_syn_245.f[1]
+net (fo=1)                              0.456          8.747          net: u_tone/phase_count_b[16]_syn_53,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_279.d[0]
+LUT3                x019y045z2          0.262    r     9.009       5  pin: u_tone/phase_count_b[16]_syn_279.f[0]
+net (fo=7)                              1.079         10.088          net: u_music/sel0_syn_8[3],  Z:/rtl/music_player.v(25)
+                                                                      pin: u_rgb/duty_b1[2]_syn_4.d[0]
+LUT2                x017y041z3          0.262    r    10.350       6  pin: u_rgb/duty_b1[2]_syn_4.f[0]
+net (fo=15)                             1.263         11.613          net: u_tone/phase_count_b[16]_syn_85,  NOFILE(0)
+                                                                      pin: u_tone/sel0_syn_630.a[1]
+LUT4                x019y043z2          0.424    f    12.037       7  pin: u_tone/sel0_syn_630.f[1]
+net (fo=1)                              0.309         12.346          net: u_tone/sel0_syn_2[3],  Z:/rtl/tone_generator.v(30)
+                                                                      pin: u_tone/sub0_syn_56.a[0]
+ADDER               x019y044z0          0.823    f    13.169       8  pin: u_tone/sub0_syn_56.f[1]
+net (fo=1)                              0.459         13.628          net: u_tone/beep_b[4],  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_265.a[0]
+LUT5                x020y043z3          0.424    f    14.052       9  pin: u_tone/phase_count_b[16]_syn_265.f[0]
+net (fo=2)                              0.459         14.511          net: u_tone/phase_count_b[16]_syn_104,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_267.b[1]
+LUT5                x020y043z0          0.543    f    15.054      10  pin: u_tone/phase_count_b[16]_syn_267.fx[0]
+net (fo=1)                              0.625         15.679          net: u_tone/phase_count_b[16]_syn_112,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_262.a[0]
+LUT5                x020y041z2          0.424    f    16.103      11  pin: u_tone/phase_count_b[16]_syn_262.f[0]
+net (fo=18)                             1.062         17.165          net: u_tone/phase_count_b[16]_syn_123,  NOFILE(0)
+                                                                      pin: u_tone/beep_reg_syn_8.a[0]
+LUT5 (reg)          x023y042z2          0.542    f    17.707      12  net: u_tone/phase_count[11],  Z:/rtl/tone_generator.v(14)
+--------------------------------------------------------------------  ---------------
+Arrival                                               17.707               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.493          1.493          pin: clk_syn_2.di
+net (fo=108)                            1.853          3.346          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/beep_reg_syn_8.clk
+capture edge                           20.000    r    23.346               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         23.230               
+clock uncertainty                      -0.100         23.130               
+clock pessimism                         0.312         23.442               
+--------------------------------------------------------------------  ---------------
+Required                                              23.442               
+--------------------------------------------------------------------  ---------------
+Slack                                                  5.735               
+
+Slack               : 5.735ns
+Begin Point         : u_tone/phase_count_b[16]_syn_269.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_tone/beep_reg_syn_8.a[1] (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 20.000ns { clk50 rising@20.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 13.985ns (cell 5.318ns (38%), net 8.667ns (62%))
+Clock Skew          : 0.064ns
+Logic Level         : 12 ( LUT5=6  LUT4=3  LUT3=1  LUT2=1  ADDER=1 )
+Max Fanout          : 19
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.660          1.660          pin: clk_syn_2.di
+net (fo=108)                            2.062          3.722          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_b[16]_syn_269.clk
+launch edge                             0.000    r     3.722               
+--------------------------------------------------------------------  ---------------
+clk2q               x017y046z3          0.146    r     3.868          pin: u_tone/phase_count_b[16]_syn_269.q[0]
+net (fo=19)                             1.012          4.880          net: u_music/step_index[4],  Z:/rtl/music_player.v(12)
+                                                                      pin: u_tone/phase_count_b[16]_syn_215.b[1]
+LUT5                x019y047z3          0.431    f     5.311       1  pin: u_tone/phase_count_b[16]_syn_215.f[1]
+net (fo=12)                             0.893          6.204          net: u_tone/phase_count_b[16]_syn_4,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_310.d[1]
+LUT4                x020y045z1          0.205    r     6.409       2  pin: u_tone/phase_count_b[16]_syn_310.f[1]
+net (fo=1)                              0.456          6.865          net: u_tone/phase_count_b[16]_syn_41,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_314.a[0]
+LUT4                x021y046z0          0.408    f     7.273       3  pin: u_tone/phase_count_b[16]_syn_314.f[0]
+net (fo=1)                              0.594          7.867          net: u_tone/phase_count_b[16]_syn_47,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_245.a[1]
+LUT5                x020y046z2          0.424    f     8.291       4  pin: u_tone/phase_count_b[16]_syn_245.f[1]
+net (fo=1)                              0.456          8.747          net: u_tone/phase_count_b[16]_syn_53,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_279.d[0]
+LUT3                x019y045z2          0.262    r     9.009       5  pin: u_tone/phase_count_b[16]_syn_279.f[0]
+net (fo=7)                              1.079         10.088          net: u_music/sel0_syn_8[3],  Z:/rtl/music_player.v(25)
+                                                                      pin: u_rgb/duty_b1[2]_syn_4.d[0]
+LUT2                x017y041z3          0.262    r    10.350       6  pin: u_rgb/duty_b1[2]_syn_4.f[0]
+net (fo=15)                             1.263         11.613          net: u_tone/phase_count_b[16]_syn_85,  NOFILE(0)
+                                                                      pin: u_tone/sel0_syn_630.a[1]
+LUT4                x019y043z2          0.424    f    12.037       7  pin: u_tone/sel0_syn_630.f[1]
+net (fo=1)                              0.309         12.346          net: u_tone/sel0_syn_2[3],  Z:/rtl/tone_generator.v(30)
+                                                                      pin: u_tone/sub0_syn_56.a[0]
+ADDER               x019y044z0          0.823    f    13.169       8  pin: u_tone/sub0_syn_56.f[1]
+net (fo=1)                              0.459         13.628          net: u_tone/beep_b[4],  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_265.a[0]
+LUT5                x020y043z3          0.424    f    14.052       9  pin: u_tone/phase_count_b[16]_syn_265.f[0]
+net (fo=2)                              0.459         14.511          net: u_tone/phase_count_b[16]_syn_104,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_267.b[1]
+LUT5                x020y043z0          0.543    f    15.054      10  pin: u_tone/phase_count_b[16]_syn_267.fx[0]
+net (fo=1)                              0.625         15.679          net: u_tone/phase_count_b[16]_syn_112,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_262.a[0]
+LUT5                x020y041z2          0.424    f    16.103      11  pin: u_tone/phase_count_b[16]_syn_262.f[0]
+net (fo=18)                             1.062         17.165          net: u_tone/phase_count_b[16]_syn_123,  NOFILE(0)
+                                                                      pin: u_tone/beep_reg_syn_8.a[1]
+LUT5 (reg)          x023y042z2          0.542    f    17.707      12  net: beep_dup_3,  Z:/rtl/student_music_top.v(17)
+--------------------------------------------------------------------  ---------------
+Arrival                                               17.707               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.493          1.493          pin: clk_syn_2.di
+net (fo=108)                            1.853          3.346          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/beep_reg_syn_8.clk
+capture edge                           20.000    r    23.346               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         23.230               
+clock uncertainty                      -0.100         23.130               
+clock pessimism                         0.312         23.442               
+--------------------------------------------------------------------  ---------------
+Required                                              23.442               
+--------------------------------------------------------------------  ---------------
+Slack                                                  5.735               
+
+Slack               : 5.857ns
+Begin Point         : u_tone/phase_count_b[16]_syn_269.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_tone/phase_count_reg[7]_syn_4.a[0] (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 20.000ns { clk50 rising@20.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 13.863ns (cell 5.318ns (38%), net 8.545ns (62%))
+Clock Skew          : 0.064ns
+Logic Level         : 12 ( LUT5=6  LUT4=3  LUT3=1  LUT2=1  ADDER=1 )
+Max Fanout          : 19
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.660          1.660          pin: clk_syn_2.di
+net (fo=108)                            2.062          3.722          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_b[16]_syn_269.clk
+launch edge                             0.000    r     3.722               
+--------------------------------------------------------------------  ---------------
+clk2q               x017y046z3          0.146    r     3.868          pin: u_tone/phase_count_b[16]_syn_269.q[0]
+net (fo=19)                             1.012          4.880          net: u_music/step_index[4],  Z:/rtl/music_player.v(12)
+                                                                      pin: u_tone/phase_count_b[16]_syn_215.b[1]
+LUT5                x019y047z3          0.431    f     5.311       1  pin: u_tone/phase_count_b[16]_syn_215.f[1]
+net (fo=12)                             0.893          6.204          net: u_tone/phase_count_b[16]_syn_4,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_310.d[1]
+LUT4                x020y045z1          0.205    r     6.409       2  pin: u_tone/phase_count_b[16]_syn_310.f[1]
+net (fo=1)                              0.456          6.865          net: u_tone/phase_count_b[16]_syn_41,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_314.a[0]
+LUT4                x021y046z0          0.408    f     7.273       3  pin: u_tone/phase_count_b[16]_syn_314.f[0]
+net (fo=1)                              0.594          7.867          net: u_tone/phase_count_b[16]_syn_47,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_245.a[1]
+LUT5                x020y046z2          0.424    f     8.291       4  pin: u_tone/phase_count_b[16]_syn_245.f[1]
+net (fo=1)                              0.456          8.747          net: u_tone/phase_count_b[16]_syn_53,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_279.d[0]
+LUT3                x019y045z2          0.262    r     9.009       5  pin: u_tone/phase_count_b[16]_syn_279.f[0]
+net (fo=7)                              1.079         10.088          net: u_music/sel0_syn_8[3],  Z:/rtl/music_player.v(25)
+                                                                      pin: u_rgb/duty_b1[2]_syn_4.d[0]
+LUT2                x017y041z3          0.262    r    10.350       6  pin: u_rgb/duty_b1[2]_syn_4.f[0]
+net (fo=15)                             1.263         11.613          net: u_tone/phase_count_b[16]_syn_85,  NOFILE(0)
+                                                                      pin: u_tone/sel0_syn_630.a[1]
+LUT4                x019y043z2          0.424    f    12.037       7  pin: u_tone/sel0_syn_630.f[1]
+net (fo=1)                              0.309         12.346          net: u_tone/sel0_syn_2[3],  Z:/rtl/tone_generator.v(30)
+                                                                      pin: u_tone/sub0_syn_56.a[0]
+ADDER               x019y044z0          0.823    f    13.169       8  pin: u_tone/sub0_syn_56.f[1]
+net (fo=1)                              0.459         13.628          net: u_tone/beep_b[4],  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_265.a[0]
+LUT5                x020y043z3          0.424    f    14.052       9  pin: u_tone/phase_count_b[16]_syn_265.f[0]
+net (fo=2)                              0.459         14.511          net: u_tone/phase_count_b[16]_syn_104,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_267.b[1]
+LUT5                x020y043z0          0.543    f    15.054      10  pin: u_tone/phase_count_b[16]_syn_267.fx[0]
+net (fo=1)                              0.625         15.679          net: u_tone/phase_count_b[16]_syn_112,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_262.a[0]
+LUT5                x020y041z2          0.424    f    16.103      11  pin: u_tone/phase_count_b[16]_syn_262.f[0]
+net (fo=18)                             0.940         17.043          net: u_tone/phase_count_b[16]_syn_123,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_reg[7]_syn_4.a[0]
+LUT5 (reg)          x022y040z3          0.542    f    17.585      12  net: u_tone/phase_count[9],  Z:/rtl/tone_generator.v(14)
+--------------------------------------------------------------------  ---------------
+Arrival                                               17.585               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.493          1.493          pin: clk_syn_2.di
+net (fo=108)                            1.853          3.346          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_reg[7]_syn_4.clk
+capture edge                           20.000    r    23.346               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         23.230               
+clock uncertainty                      -0.100         23.130               
+clock pessimism                         0.312         23.442               
+--------------------------------------------------------------------  ---------------
+Required                                              23.442               
+--------------------------------------------------------------------  ---------------
+Slack                                                  5.857               
+
+Slack               : 5.857ns
+Begin Point         : u_tone/phase_count_b[16]_syn_269.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_tone/phase_count_reg[7]_syn_4.a[1] (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 20.000ns { clk50 rising@20.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 13.863ns (cell 5.318ns (38%), net 8.545ns (62%))
+Clock Skew          : 0.064ns
+Logic Level         : 12 ( LUT5=6  LUT4=3  LUT3=1  LUT2=1  ADDER=1 )
+Max Fanout          : 19
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.660          1.660          pin: clk_syn_2.di
+net (fo=108)                            2.062          3.722          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_b[16]_syn_269.clk
+launch edge                             0.000    r     3.722               
+--------------------------------------------------------------------  ---------------
+clk2q               x017y046z3          0.146    r     3.868          pin: u_tone/phase_count_b[16]_syn_269.q[0]
+net (fo=19)                             1.012          4.880          net: u_music/step_index[4],  Z:/rtl/music_player.v(12)
+                                                                      pin: u_tone/phase_count_b[16]_syn_215.b[1]
+LUT5                x019y047z3          0.431    f     5.311       1  pin: u_tone/phase_count_b[16]_syn_215.f[1]
+net (fo=12)                             0.893          6.204          net: u_tone/phase_count_b[16]_syn_4,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_310.d[1]
+LUT4                x020y045z1          0.205    r     6.409       2  pin: u_tone/phase_count_b[16]_syn_310.f[1]
+net (fo=1)                              0.456          6.865          net: u_tone/phase_count_b[16]_syn_41,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_314.a[0]
+LUT4                x021y046z0          0.408    f     7.273       3  pin: u_tone/phase_count_b[16]_syn_314.f[0]
+net (fo=1)                              0.594          7.867          net: u_tone/phase_count_b[16]_syn_47,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_245.a[1]
+LUT5                x020y046z2          0.424    f     8.291       4  pin: u_tone/phase_count_b[16]_syn_245.f[1]
+net (fo=1)                              0.456          8.747          net: u_tone/phase_count_b[16]_syn_53,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_279.d[0]
+LUT3                x019y045z2          0.262    r     9.009       5  pin: u_tone/phase_count_b[16]_syn_279.f[0]
+net (fo=7)                              1.079         10.088          net: u_music/sel0_syn_8[3],  Z:/rtl/music_player.v(25)
+                                                                      pin: u_rgb/duty_b1[2]_syn_4.d[0]
+LUT2                x017y041z3          0.262    r    10.350       6  pin: u_rgb/duty_b1[2]_syn_4.f[0]
+net (fo=15)                             1.263         11.613          net: u_tone/phase_count_b[16]_syn_85,  NOFILE(0)
+                                                                      pin: u_tone/sel0_syn_630.a[1]
+LUT4                x019y043z2          0.424    f    12.037       7  pin: u_tone/sel0_syn_630.f[1]
+net (fo=1)                              0.309         12.346          net: u_tone/sel0_syn_2[3],  Z:/rtl/tone_generator.v(30)
+                                                                      pin: u_tone/sub0_syn_56.a[0]
+ADDER               x019y044z0          0.823    f    13.169       8  pin: u_tone/sub0_syn_56.f[1]
+net (fo=1)                              0.459         13.628          net: u_tone/beep_b[4],  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_265.a[0]
+LUT5                x020y043z3          0.424    f    14.052       9  pin: u_tone/phase_count_b[16]_syn_265.f[0]
+net (fo=2)                              0.459         14.511          net: u_tone/phase_count_b[16]_syn_104,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_267.b[1]
+LUT5                x020y043z0          0.543    f    15.054      10  pin: u_tone/phase_count_b[16]_syn_267.fx[0]
+net (fo=1)                              0.625         15.679          net: u_tone/phase_count_b[16]_syn_112,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_262.a[0]
+LUT5                x020y041z2          0.424    f    16.103      11  pin: u_tone/phase_count_b[16]_syn_262.f[0]
+net (fo=18)                             0.940         17.043          net: u_tone/phase_count_b[16]_syn_123,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_reg[7]_syn_4.a[1]
+LUT5 (reg)          x022y040z3          0.542    f    17.585      12  net: u_tone/phase_count[7],  Z:/rtl/tone_generator.v(14)
+--------------------------------------------------------------------  ---------------
+Arrival                                               17.585               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.493          1.493          pin: clk_syn_2.di
+net (fo=108)                            1.853          3.346          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_reg[7]_syn_4.clk
+capture edge                           20.000    r    23.346               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         23.230               
+clock uncertainty                      -0.100         23.130               
+clock pessimism                         0.312         23.442               
+--------------------------------------------------------------------  ---------------
+Required                                              23.442               
+--------------------------------------------------------------------  ---------------
+Slack                                                  5.857               
+
+Slack               : 5.857ns
+Begin Point         : u_tone/phase_count_b[16]_syn_269.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_tone/phase_count_reg[10]_syn_4.a[0] (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 20.000ns { clk50 rising@20.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 13.863ns (cell 5.318ns (38%), net 8.545ns (62%))
+Clock Skew          : 0.064ns
+Logic Level         : 12 ( LUT5=6  LUT4=3  LUT3=1  LUT2=1  ADDER=1 )
+Max Fanout          : 19
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.660          1.660          pin: clk_syn_2.di
+net (fo=108)                            2.062          3.722          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_b[16]_syn_269.clk
+launch edge                             0.000    r     3.722               
+--------------------------------------------------------------------  ---------------
+clk2q               x017y046z3          0.146    r     3.868          pin: u_tone/phase_count_b[16]_syn_269.q[0]
+net (fo=19)                             1.012          4.880          net: u_music/step_index[4],  Z:/rtl/music_player.v(12)
+                                                                      pin: u_tone/phase_count_b[16]_syn_215.b[1]
+LUT5                x019y047z3          0.431    f     5.311       1  pin: u_tone/phase_count_b[16]_syn_215.f[1]
+net (fo=12)                             0.893          6.204          net: u_tone/phase_count_b[16]_syn_4,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_310.d[1]
+LUT4                x020y045z1          0.205    r     6.409       2  pin: u_tone/phase_count_b[16]_syn_310.f[1]
+net (fo=1)                              0.456          6.865          net: u_tone/phase_count_b[16]_syn_41,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_314.a[0]
+LUT4                x021y046z0          0.408    f     7.273       3  pin: u_tone/phase_count_b[16]_syn_314.f[0]
+net (fo=1)                              0.594          7.867          net: u_tone/phase_count_b[16]_syn_47,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_245.a[1]
+LUT5                x020y046z2          0.424    f     8.291       4  pin: u_tone/phase_count_b[16]_syn_245.f[1]
+net (fo=1)                              0.456          8.747          net: u_tone/phase_count_b[16]_syn_53,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_279.d[0]
+LUT3                x019y045z2          0.262    r     9.009       5  pin: u_tone/phase_count_b[16]_syn_279.f[0]
+net (fo=7)                              1.079         10.088          net: u_music/sel0_syn_8[3],  Z:/rtl/music_player.v(25)
+                                                                      pin: u_rgb/duty_b1[2]_syn_4.d[0]
+LUT2                x017y041z3          0.262    r    10.350       6  pin: u_rgb/duty_b1[2]_syn_4.f[0]
+net (fo=15)                             1.263         11.613          net: u_tone/phase_count_b[16]_syn_85,  NOFILE(0)
+                                                                      pin: u_tone/sel0_syn_630.a[1]
+LUT4                x019y043z2          0.424    f    12.037       7  pin: u_tone/sel0_syn_630.f[1]
+net (fo=1)                              0.309         12.346          net: u_tone/sel0_syn_2[3],  Z:/rtl/tone_generator.v(30)
+                                                                      pin: u_tone/sub0_syn_56.a[0]
+ADDER               x019y044z0          0.823    f    13.169       8  pin: u_tone/sub0_syn_56.f[1]
+net (fo=1)                              0.459         13.628          net: u_tone/beep_b[4],  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_265.a[0]
+LUT5                x020y043z3          0.424    f    14.052       9  pin: u_tone/phase_count_b[16]_syn_265.f[0]
+net (fo=2)                              0.459         14.511          net: u_tone/phase_count_b[16]_syn_104,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_267.b[1]
+LUT5                x020y043z0          0.543    f    15.054      10  pin: u_tone/phase_count_b[16]_syn_267.fx[0]
+net (fo=1)                              0.625         15.679          net: u_tone/phase_count_b[16]_syn_112,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_262.a[0]
+LUT5                x020y041z2          0.424    f    16.103      11  pin: u_tone/phase_count_b[16]_syn_262.f[0]
+net (fo=18)                             0.940         17.043          net: u_tone/phase_count_b[16]_syn_123,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_reg[10]_syn_4.a[0]
+LUT5 (reg)          x023y040z2          0.542    f    17.585      12  net: u_tone/phase_count[0],  Z:/rtl/tone_generator.v(14)
+--------------------------------------------------------------------  ---------------
+Arrival                                               17.585               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.493          1.493          pin: clk_syn_2.di
+net (fo=108)                            1.853          3.346          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_reg[10]_syn_4.clk
+capture edge                           20.000    r    23.346               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         23.230               
+clock uncertainty                      -0.100         23.130               
+clock pessimism                         0.312         23.442               
+--------------------------------------------------------------------  ---------------
+Required                                              23.442               
+--------------------------------------------------------------------  ---------------
+Slack                                                  5.857               
+
+Slack               : 5.857ns
+Begin Point         : u_tone/phase_count_b[16]_syn_269.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : u_tone/phase_count_reg[10]_syn_4.a[1] (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : setup
+Process             : slow
+Budget              : 20.000ns { clk50 rising@20.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 13.863ns (cell 5.318ns (38%), net 8.545ns (62%))
+Clock Skew          : 0.064ns
+Logic Level         : 12 ( LUT5=6  LUT4=3  LUT3=1  LUT2=1  ADDER=1 )
+Max Fanout          : 19
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.660          1.660          pin: clk_syn_2.di
+net (fo=108)                            2.062          3.722          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_b[16]_syn_269.clk
+launch edge                             0.000    r     3.722               
+--------------------------------------------------------------------  ---------------
+clk2q               x017y046z3          0.146    r     3.868          pin: u_tone/phase_count_b[16]_syn_269.q[0]
+net (fo=19)                             1.012          4.880          net: u_music/step_index[4],  Z:/rtl/music_player.v(12)
+                                                                      pin: u_tone/phase_count_b[16]_syn_215.b[1]
+LUT5                x019y047z3          0.431    f     5.311       1  pin: u_tone/phase_count_b[16]_syn_215.f[1]
+net (fo=12)                             0.893          6.204          net: u_tone/phase_count_b[16]_syn_4,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_310.d[1]
+LUT4                x020y045z1          0.205    r     6.409       2  pin: u_tone/phase_count_b[16]_syn_310.f[1]
+net (fo=1)                              0.456          6.865          net: u_tone/phase_count_b[16]_syn_41,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_314.a[0]
+LUT4                x021y046z0          0.408    f     7.273       3  pin: u_tone/phase_count_b[16]_syn_314.f[0]
+net (fo=1)                              0.594          7.867          net: u_tone/phase_count_b[16]_syn_47,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_245.a[1]
+LUT5                x020y046z2          0.424    f     8.291       4  pin: u_tone/phase_count_b[16]_syn_245.f[1]
+net (fo=1)                              0.456          8.747          net: u_tone/phase_count_b[16]_syn_53,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_279.d[0]
+LUT3                x019y045z2          0.262    r     9.009       5  pin: u_tone/phase_count_b[16]_syn_279.f[0]
+net (fo=7)                              1.079         10.088          net: u_music/sel0_syn_8[3],  Z:/rtl/music_player.v(25)
+                                                                      pin: u_rgb/duty_b1[2]_syn_4.d[0]
+LUT2                x017y041z3          0.262    r    10.350       6  pin: u_rgb/duty_b1[2]_syn_4.f[0]
+net (fo=15)                             1.263         11.613          net: u_tone/phase_count_b[16]_syn_85,  NOFILE(0)
+                                                                      pin: u_tone/sel0_syn_630.a[1]
+LUT4                x019y043z2          0.424    f    12.037       7  pin: u_tone/sel0_syn_630.f[1]
+net (fo=1)                              0.309         12.346          net: u_tone/sel0_syn_2[3],  Z:/rtl/tone_generator.v(30)
+                                                                      pin: u_tone/sub0_syn_56.a[0]
+ADDER               x019y044z0          0.823    f    13.169       8  pin: u_tone/sub0_syn_56.f[1]
+net (fo=1)                              0.459         13.628          net: u_tone/beep_b[4],  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_265.a[0]
+LUT5                x020y043z3          0.424    f    14.052       9  pin: u_tone/phase_count_b[16]_syn_265.f[0]
+net (fo=2)                              0.459         14.511          net: u_tone/phase_count_b[16]_syn_104,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_267.b[1]
+LUT5                x020y043z0          0.543    f    15.054      10  pin: u_tone/phase_count_b[16]_syn_267.fx[0]
+net (fo=1)                              0.625         15.679          net: u_tone/phase_count_b[16]_syn_112,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_b[16]_syn_262.a[0]
+LUT5                x020y041z2          0.424    f    16.103      11  pin: u_tone/phase_count_b[16]_syn_262.f[0]
+net (fo=18)                             0.940         17.043          net: u_tone/phase_count_b[16]_syn_123,  NOFILE(0)
+                                                                      pin: u_tone/phase_count_reg[10]_syn_4.a[1]
+LUT5 (reg)          x023y040z2          0.542    f    17.585      12  net: u_tone/phase_count[10],  Z:/rtl/tone_generator.v(14)
+--------------------------------------------------------------------  ---------------
+Arrival                                               17.585               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.493          1.493          pin: clk_syn_2.di
+net (fo=108)                            1.853          3.346          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_tone/phase_count_reg[10]_syn_4.clk
+capture edge                           20.000    r    23.346               
+--------------------------------------------------------------------  ---------------
+setup                                  -0.116         23.230               
+clock uncertainty                      -0.100         23.130               
+clock pessimism                         0.312         23.442               
+--------------------------------------------------------------------  ---------------
+Required                                              23.442               
+--------------------------------------------------------------------  ---------------
+Slack                                                  5.857               
+
+
+
+Min Paths
+----------------------------------------------------------------------------------------------------
+Slack               : 0.181ns
+Begin Point         : u_reset/sync_ff_reg[0]_syn_3.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : keys[2]$u_key/press_n_syn_24.sr (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : removal
+Process             : fast
+Budget              : 0.000ns { clk50 rising@0.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 0.579ns (cell 0.196ns (33%), net 0.383ns (67%))
+Clock Skew          : 0.045ns
+Logic Level         : 0
+Max Fanout          : 112
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.184          1.184          pin: clk_syn_2.di
+net (fo=108)                            1.756          2.940          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_reset/sync_ff_reg[0]_syn_3.clk
+launch edge                             0.000    r     2.940               
+--------------------------------------------------------------------  ---------------
+clk2q               x026y017z0          0.109    f     3.049          pin: u_reset/sync_ff_reg[0]_syn_3.q[0]
+net (fo=112)                            0.383          3.432          net: u_reset/sync_ff[1],  Z:/rtl/reset_sync.v(8)
+                                                                      pin: keys[2]$u_key/press_n_syn_24.sr
+reg                 x023y017z1          0.087    r     3.519               
+--------------------------------------------------------------------  ---------------
+Arrival                                                3.519               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.302          1.302          pin: clk_syn_2.di
+net (fo=108)                            1.930          3.232          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: keys[2]$u_key/press_n_syn_24.clk
+capture edge                            0.000    r     3.232               
+--------------------------------------------------------------------  ---------------
+removal                                 0.253          3.485               
+clock uncertainty                       0.100          3.585               
+clock pessimism                        -0.247          3.338               
+--------------------------------------------------------------------  ---------------
+Required                                               3.338               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.181               
+
+Slack               : 0.181ns
+Begin Point         : u_reset/sync_ff_reg[0]_syn_3.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : keys[2]$u_key/count_reg[3]_syn_4.sr (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : removal
+Process             : fast
+Budget              : 0.000ns { clk50 rising@0.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 0.579ns (cell 0.196ns (33%), net 0.383ns (67%))
+Clock Skew          : 0.045ns
+Logic Level         : 0
+Max Fanout          : 112
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.184          1.184          pin: clk_syn_2.di
+net (fo=108)                            1.756          2.940          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_reset/sync_ff_reg[0]_syn_3.clk
+launch edge                             0.000    r     2.940               
+--------------------------------------------------------------------  ---------------
+clk2q               x026y017z0          0.109    f     3.049          pin: u_reset/sync_ff_reg[0]_syn_3.q[0]
+net (fo=112)                            0.383          3.432          net: u_reset/sync_ff[1],  Z:/rtl/reset_sync.v(8)
+                                                                      pin: keys[2]$u_key/count_reg[3]_syn_4.sr
+reg                 x023y017z0          0.087    r     3.519               
+--------------------------------------------------------------------  ---------------
+Arrival                                                3.519               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.302          1.302          pin: clk_syn_2.di
+net (fo=108)                            1.930          3.232          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: keys[2]$u_key/count_reg[3]_syn_4.clk
+capture edge                            0.000    r     3.232               
+--------------------------------------------------------------------  ---------------
+removal                                 0.253          3.485               
+clock uncertainty                       0.100          3.585               
+clock pessimism                        -0.247          3.338               
+--------------------------------------------------------------------  ---------------
+Required                                               3.338               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.181               
+
+Slack               : 0.245ns
+Begin Point         : u_reset/sync_ff_reg[0]_syn_3.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : keys[2]$u_key/sync_ff_reg[0]_syn_3.sr (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : removal
+Process             : fast
+Budget              : 0.000ns { clk50 rising@0.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 0.643ns (cell 0.196ns (30%), net 0.447ns (70%))
+Clock Skew          : 0.045ns
+Logic Level         : 0
+Max Fanout          : 112
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.184          1.184          pin: clk_syn_2.di
+net (fo=108)                            1.756          2.940          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_reset/sync_ff_reg[0]_syn_3.clk
+launch edge                             0.000    r     2.940               
+--------------------------------------------------------------------  ---------------
+clk2q               x026y017z0          0.109    f     3.049          pin: u_reset/sync_ff_reg[0]_syn_3.q[0]
+net (fo=112)                            0.447          3.496          net: u_reset/sync_ff[1],  Z:/rtl/reset_sync.v(8)
+                                                                      pin: keys[2]$u_key/sync_ff_reg[0]_syn_3.sr
+reg                 x025y020z1          0.087    r     3.583               
+--------------------------------------------------------------------  ---------------
+Arrival                                                3.583               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.302          1.302          pin: clk_syn_2.di
+net (fo=108)                            1.930          3.232          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: keys[2]$u_key/sync_ff_reg[0]_syn_3.clk
+capture edge                            0.000    r     3.232               
+--------------------------------------------------------------------  ---------------
+removal                                 0.253          3.485               
+clock uncertainty                       0.100          3.585               
+clock pessimism                        -0.247          3.338               
+--------------------------------------------------------------------  ---------------
+Required                                               3.338               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.245               
+
+Slack               : 0.307ns
+Begin Point         : u_reset/sync_ff_reg[0]_syn_3.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : keys[2]$u_key/press_n_syn_28.sr (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : removal
+Process             : fast
+Budget              : 0.000ns { clk50 rising@0.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 0.705ns (cell 0.196ns (27%), net 0.509ns (73%))
+Clock Skew          : 0.045ns
+Logic Level         : 0
+Max Fanout          : 112
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.184          1.184          pin: clk_syn_2.di
+net (fo=108)                            1.756          2.940          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_reset/sync_ff_reg[0]_syn_3.clk
+launch edge                             0.000    r     2.940               
+--------------------------------------------------------------------  ---------------
+clk2q               x026y017z0          0.109    f     3.049          pin: u_reset/sync_ff_reg[0]_syn_3.q[0]
+net (fo=112)                            0.509          3.558          net: u_reset/sync_ff[1],  Z:/rtl/reset_sync.v(8)
+                                                                      pin: keys[2]$u_key/press_n_syn_28.sr
+reg                 x023y018z1          0.087    r     3.645               
+--------------------------------------------------------------------  ---------------
+Arrival                                                3.645               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.302          1.302          pin: clk_syn_2.di
+net (fo=108)                            1.930          3.232          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: keys[2]$u_key/press_n_syn_28.clk
+capture edge                            0.000    r     3.232               
+--------------------------------------------------------------------  ---------------
+removal                                 0.253          3.485               
+clock uncertainty                       0.100          3.585               
+clock pessimism                        -0.247          3.338               
+--------------------------------------------------------------------  ---------------
+Required                                               3.338               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.307               
+
+Slack               : 0.326ns
+Begin Point         : u_reset/sync_ff_reg[0]_syn_3.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : keys[2]$u_key/count_reg[1]_syn_4.sr (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : removal
+Process             : fast
+Budget              : 0.000ns { clk50 rising@0.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 0.724ns (cell 0.196ns (27%), net 0.528ns (73%))
+Clock Skew          : 0.045ns
+Logic Level         : 0
+Max Fanout          : 112
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.184          1.184          pin: clk_syn_2.di
+net (fo=108)                            1.756          2.940          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_reset/sync_ff_reg[0]_syn_3.clk
+launch edge                             0.000    r     2.940               
+--------------------------------------------------------------------  ---------------
+clk2q               x026y017z0          0.109    f     3.049          pin: u_reset/sync_ff_reg[0]_syn_3.q[0]
+net (fo=112)                            0.528          3.577          net: u_reset/sync_ff[1],  Z:/rtl/reset_sync.v(8)
+                                                                      pin: keys[2]$u_key/count_reg[1]_syn_4.sr
+reg                 x022y017z0          0.087    r     3.664               
+--------------------------------------------------------------------  ---------------
+Arrival                                                3.664               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.302          1.302          pin: clk_syn_2.di
+net (fo=108)                            1.930          3.232          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: keys[2]$u_key/count_reg[1]_syn_4.clk
+capture edge                            0.000    r     3.232               
+--------------------------------------------------------------------  ---------------
+removal                                 0.253          3.485               
+clock uncertainty                       0.100          3.585               
+clock pessimism                        -0.247          3.338               
+--------------------------------------------------------------------  ---------------
+Required                                               3.338               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.326               
+
+Slack               : 0.385ns
+Begin Point         : keys[0]$u_key/count_reg[14]_syn_4.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : keys[0]$u_key/count_reg[11]_syn_4.b[0] (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : hold
+Process             : fast
+Budget              : 0.000ns { clk50 rising@0.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 0.561ns (cell 0.428ns (76%), net 0.133ns (24%))
+Clock Skew          : 0.015ns
+Logic Level         : 1 ( LUT3=1 )
+Max Fanout          : 15
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.184          1.184          pin: clk_syn_2.di
+net (fo=108)                            1.756          2.940          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: keys[0]$u_key/count_reg[14]_syn_4.clk
+launch edge                             0.000    r     2.940               
+--------------------------------------------------------------------  ---------------
+clk2q               x011y019z0          0.109    f     3.049          pin: keys[0]$u_key/count_reg[14]_syn_4.q[0]
+net (fo=15)                             0.133          3.182          net: keys[0]$u_key/stable_n,  Z:/rtl/key_filter.v(16)
+                                                                      pin: keys[0]$u_key/count_reg[11]_syn_4.b[0]
+LUT3 (reg)          x011y019z1          0.319    r     3.501       1  net: keys[0]$u_key/count[12],  Z:/rtl/key_filter.v(17)
+--------------------------------------------------------------------  ---------------
+Arrival                                                3.501               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.302          1.302          pin: clk_syn_2.di
+net (fo=108)                            1.930          3.232          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: keys[0]$u_key/count_reg[11]_syn_4.clk
+capture edge                            0.000    r     3.232               
+--------------------------------------------------------------------  ---------------
+hold                                    0.061          3.293               
+clock uncertainty                       0.100          3.393               
+clock pessimism                        -0.277          3.116               
+--------------------------------------------------------------------  ---------------
+Required                                               3.116               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.385               
+
+Slack               : 0.385ns
+Begin Point         : keys[0]$u_key/count_reg[14]_syn_4.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : keys[0]$u_key/count_reg[11]_syn_4.b[1] (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : hold
+Process             : fast
+Budget              : 0.000ns { clk50 rising@0.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 0.561ns (cell 0.428ns (76%), net 0.133ns (24%))
+Clock Skew          : 0.015ns
+Logic Level         : 1 ( LUT3=1 )
+Max Fanout          : 15
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.184          1.184          pin: clk_syn_2.di
+net (fo=108)                            1.756          2.940          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: keys[0]$u_key/count_reg[14]_syn_4.clk
+launch edge                             0.000    r     2.940               
+--------------------------------------------------------------------  ---------------
+clk2q               x011y019z0          0.109    f     3.049          pin: keys[0]$u_key/count_reg[14]_syn_4.q[0]
+net (fo=15)                             0.133          3.182          net: keys[0]$u_key/stable_n,  Z:/rtl/key_filter.v(16)
+                                                                      pin: keys[0]$u_key/count_reg[11]_syn_4.b[1]
+LUT3 (reg)          x011y019z1          0.319    r     3.501       1  net: keys[0]$u_key/count[11],  Z:/rtl/key_filter.v(17)
+--------------------------------------------------------------------  ---------------
+Arrival                                                3.501               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.302          1.302          pin: clk_syn_2.di
+net (fo=108)                            1.930          3.232          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: keys[0]$u_key/count_reg[11]_syn_4.clk
+capture edge                            0.000    r     3.232               
+--------------------------------------------------------------------  ---------------
+hold                                    0.061          3.293               
+clock uncertainty                       0.100          3.393               
+clock pessimism                        -0.277          3.116               
+--------------------------------------------------------------------  ---------------
+Required                                               3.116               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.385               
+
+Slack               : 0.421ns
+Begin Point         : u_reset/sync_ff_reg[0]_syn_3.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : keys[1]$u_key/sync_ff_reg[0]_syn_3.sr (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : removal
+Process             : fast
+Budget              : 0.000ns { clk50 rising@0.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 0.819ns (cell 0.196ns (23%), net 0.623ns (77%))
+Clock Skew          : 0.045ns
+Logic Level         : 0
+Max Fanout          : 112
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.184          1.184          pin: clk_syn_2.di
+net (fo=108)                            1.756          2.940          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_reset/sync_ff_reg[0]_syn_3.clk
+launch edge                             0.000    r     2.940               
+--------------------------------------------------------------------  ---------------
+clk2q               x026y017z0          0.109    f     3.049          pin: u_reset/sync_ff_reg[0]_syn_3.q[0]
+net (fo=112)                            0.623          3.672          net: u_reset/sync_ff[1],  Z:/rtl/reset_sync.v(8)
+                                                                      pin: keys[1]$u_key/sync_ff_reg[0]_syn_3.sr
+reg                 x023y020z0          0.087    r     3.759               
+--------------------------------------------------------------------  ---------------
+Arrival                                                3.759               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.302          1.302          pin: clk_syn_2.di
+net (fo=108)                            1.930          3.232          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: keys[1]$u_key/sync_ff_reg[0]_syn_3.clk
+capture edge                            0.000    r     3.232               
+--------------------------------------------------------------------  ---------------
+removal                                 0.253          3.485               
+clock uncertainty                       0.100          3.585               
+clock pessimism                        -0.247          3.338               
+--------------------------------------------------------------------  ---------------
+Required                                               3.338               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.421               
+
+Slack               : 0.448ns
+Begin Point         : u_reset/sync_ff_reg[0]_syn_3.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : keys[2]$u_key/count_reg[16]_syn_4.sr (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : removal
+Process             : fast
+Budget              : 0.000ns { clk50 rising@0.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 0.846ns (cell 0.196ns (23%), net 0.650ns (77%))
+Clock Skew          : 0.045ns
+Logic Level         : 0
+Max Fanout          : 112
+Clock Uncertainty   : 0.100ns (sdc uncertainty: 0.000ns, default uncertainty: 0.100ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.184          1.184          pin: clk_syn_2.di
+net (fo=108)                            1.756          2.940          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: u_reset/sync_ff_reg[0]_syn_3.clk
+launch edge                             0.000    r     2.940               
+--------------------------------------------------------------------  ---------------
+clk2q               x026y017z0          0.109    f     3.049          pin: u_reset/sync_ff_reg[0]_syn_3.q[0]
+net (fo=112)                            0.650          3.699          net: u_reset/sync_ff[1],  Z:/rtl/reset_sync.v(8)
+                                                                      pin: keys[2]$u_key/count_reg[16]_syn_4.sr
+reg                 x022y019z0          0.087    r     3.786               
+--------------------------------------------------------------------  ---------------
+Arrival                                                3.786               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.302          1.302          pin: clk_syn_2.di
+net (fo=108)                            1.930          3.232          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: keys[2]$u_key/count_reg[16]_syn_4.clk
+capture edge                            0.000    r     3.232               
+--------------------------------------------------------------------  ---------------
+removal                                 0.253          3.485               
+clock uncertainty                       0.100          3.585               
+clock pessimism                        -0.247          3.338               
+--------------------------------------------------------------------  ---------------
+Required                                               3.338               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.448               
+
+Slack               : 0.465ns
+Begin Point         : keys[1]$u_key/sync_ff_reg[0]_syn_3.clk (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+End Point           : keys[1]$u_key/sync_ff_reg[0]_syn_3.mi[0] (rising edge triggered by clock clk50  { rise@0.000000ns  fall@10.000000ns  period=20.000000 })
+Check Type          : hold
+Process             : fast
+Budget              : 0.000ns { clk50 rising@0.000ns - clk50 rising@0.000ns }
+Data Path Delay     : 0.526ns (cell 0.204ns (38%), net 0.322ns (62%))
+Clock Skew          : 0.000ns
+Logic Level         : 0
+Max Fanout          : 1
+Clock Uncertainty   : 0.000ns (sdc uncertainty: 0.000ns, default uncertainty: 0.000ns)
+
+Delay Type          Location             Incr           Path   Level  Netlist Info
+--------------------------------------------------------------------  ---------------
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.184          1.184          pin: clk_syn_2.di
+net (fo=108)                            1.756          2.940          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: keys[1]$u_key/sync_ff_reg[0]_syn_3.clk
+launch edge                             0.000    r     2.940               
+--------------------------------------------------------------------  ---------------
+clk2q               x023y020z0          0.109    f     3.049          pin: keys[1]$u_key/sync_ff_reg[0]_syn_3.q[1]
+net (fo=1)                              0.322          3.371          net: keys[1]$u_key/sync_ff[0],  Z:/rtl/key_filter.v(15)
+                                                                      pin: keys[1]$u_key/sync_ff_reg[0]_syn_3.mi[0]
+reg                 x023y020z0          0.095    f     3.466          net: keys[1]$u_key/sync_ff[1],  Z:/rtl/key_filter.v(15)
+--------------------------------------------------------------------  ---------------
+Arrival                                                3.466               
+
+source latency                          0.000          0.000               
+port                T8                  0.000          0.000          pin: clk
+hierarchy                               0.000          0.000          pin: clk_syn_2.ipad
+PAD                 x017y071            1.302          1.302          pin: clk_syn_2.di
+net (fo=108)                            1.930          3.232          net: clk_dup_1,  Z:/rtl/student_music_top.v(11)
+                                                                      pin: keys[1]$u_key/sync_ff_reg[0]_syn_3.clk
+capture edge                            0.000    r     3.232               
+--------------------------------------------------------------------  ---------------
+hold                                    0.061          3.293               
+clock uncertainty                       0.000          3.293               
+clock pessimism                        -0.292          3.001               
+--------------------------------------------------------------------  ---------------
+Required                                               3.001               
+--------------------------------------------------------------------  ---------------
+Slack                                                  0.465               
+
+
+Inter clock domain timing
+--------------------------------------------------
+
+IP timing
+--------------------------------------------------

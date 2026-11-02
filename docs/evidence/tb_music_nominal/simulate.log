@@ -1,0 +1,37 @@
+
+****** xsim v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_music_nominal/xsim_script.tcl
+# xsim {tb_music_nominal} -autoloadwcfg -tclbatch {run.tcl}
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source run.tcl
+## open_vcd waveform.vcd
+## if {[llength [get_objects -quiet /tb_music_nominal/rst_n]] > 0} {log_vcd /tb_music_nominal/rst_n}
+## if {[llength [get_objects -quiet /tb_music_nominal/reset_n]] > 0} {log_vcd /tb_music_nominal/reset_n}
+## if {[llength [get_objects -quiet /tb_music_nominal/async_rst_n]] > 0} {log_vcd /tb_music_nominal/async_rst_n}
+## if {[llength [get_objects -quiet /tb_music_nominal/synced_rst_n]] > 0} {log_vcd /tb_music_nominal/synced_rst_n}
+## if {[llength [get_objects -quiet /tb_music_nominal/key_n]] > 0} {log_vcd /tb_music_nominal/key_n}
+## if {[llength [get_objects -quiet /tb_music_nominal/restart]] > 0} {log_vcd /tb_music_nominal/restart}
+## if {[llength [get_objects -quiet /tb_music_nominal/press]] > 0} {log_vcd /tb_music_nominal/press}
+## if {[llength [get_objects -quiet /tb_music_nominal/track]] > 0} {log_vcd /tb_music_nominal/track}
+## if {[llength [get_objects -quiet /tb_music_nominal/note]] > 0} {log_vcd /tb_music_nominal/note}
+## if {[llength [get_objects -quiet /tb_music_nominal/gate]] > 0} {log_vcd /tb_music_nominal/gate}
+## if {[llength [get_objects -quiet /tb_music_nominal/step_index]] > 0} {log_vcd /tb_music_nominal/step_index}
+## if {[llength [get_objects -quiet /tb_music_nominal/loop_pulse]] > 0} {log_vcd /tb_music_nominal/loop_pulse}
+## if {[llength [get_objects -quiet /tb_music_nominal/beep]] > 0} {log_vcd /tb_music_nominal/beep}
+## if {[llength [get_objects -quiet /tb_music_nominal/digits]] > 0} {log_vcd /tb_music_nominal/digits}
+## if {[llength [get_objects -quiet /tb_music_nominal/seg_n]] > 0} {log_vcd /tb_music_nominal/seg_n}
+## if {[llength [get_objects -quiet /tb_music_nominal/digit_en]] > 0} {log_vcd /tb_music_nominal/digit_en}
+## if {[llength [get_objects -quiet /tb_music_nominal/rgb]] > 0} {log_vcd /tb_music_nominal/rgb}
+## if {[llength [get_objects -quiet /tb_music_nominal/rgb_low]] > 0} {log_vcd /tb_music_nominal/rgb_low}
+## if {[llength [get_objects -quiet /tb_music_nominal/rgb_high]] > 0} {log_vcd /tb_music_nominal/rgb_high}
+## run all
+PASS tb_music_nominal: default 50 MHz constants and short white-box boundary windows; not a full 10-second run
+$finish called at time : 2551 ns : File "Z:/tb/tb_music_nominal.sv" Line 86
+## close_vcd
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:40:55 2026...

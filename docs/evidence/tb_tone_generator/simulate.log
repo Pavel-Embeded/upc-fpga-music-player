@@ -1,0 +1,38 @@
+
+****** xsim v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_tone_generator/xsim_script.tcl
+# xsim {tb_tone_generator} -autoloadwcfg -tclbatch {run.tcl}
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source run.tcl
+## open_vcd waveform.vcd
+## if {[llength [get_objects -quiet /tb_tone_generator/rst_n]] > 0} {log_vcd /tb_tone_generator/rst_n}
+## if {[llength [get_objects -quiet /tb_tone_generator/reset_n]] > 0} {log_vcd /tb_tone_generator/reset_n}
+## if {[llength [get_objects -quiet /tb_tone_generator/async_rst_n]] > 0} {log_vcd /tb_tone_generator/async_rst_n}
+## if {[llength [get_objects -quiet /tb_tone_generator/synced_rst_n]] > 0} {log_vcd /tb_tone_generator/synced_rst_n}
+## if {[llength [get_objects -quiet /tb_tone_generator/key_n]] > 0} {log_vcd /tb_tone_generator/key_n}
+## if {[llength [get_objects -quiet /tb_tone_generator/restart]] > 0} {log_vcd /tb_tone_generator/restart}
+## if {[llength [get_objects -quiet /tb_tone_generator/press]] > 0} {log_vcd /tb_tone_generator/press}
+## if {[llength [get_objects -quiet /tb_tone_generator/track]] > 0} {log_vcd /tb_tone_generator/track}
+## if {[llength [get_objects -quiet /tb_tone_generator/note]] > 0} {log_vcd /tb_tone_generator/note}
+## if {[llength [get_objects -quiet /tb_tone_generator/gate]] > 0} {log_vcd /tb_tone_generator/gate}
+## if {[llength [get_objects -quiet /tb_tone_generator/step_index]] > 0} {log_vcd /tb_tone_generator/step_index}
+## if {[llength [get_objects -quiet /tb_tone_generator/loop_pulse]] > 0} {log_vcd /tb_tone_generator/loop_pulse}
+## if {[llength [get_objects -quiet /tb_tone_generator/beep]] > 0} {log_vcd /tb_tone_generator/beep}
+## if {[llength [get_objects -quiet /tb_tone_generator/digits]] > 0} {log_vcd /tb_tone_generator/digits}
+## if {[llength [get_objects -quiet /tb_tone_generator/seg_n]] > 0} {log_vcd /tb_tone_generator/seg_n}
+## if {[llength [get_objects -quiet /tb_tone_generator/digit_en]] > 0} {log_vcd /tb_tone_generator/digit_en}
+## if {[llength [get_objects -quiet /tb_tone_generator/rgb]] > 0} {log_vcd /tb_tone_generator/rgb}
+## if {[llength [get_objects -quiet /tb_tone_generator/rgb_low]] > 0} {log_vcd /tb_tone_generator/rgb_low}
+## if {[llength [get_objects -quiet /tb_tone_generator/rgb_high]] > 0} {log_vcd /tb_tone_generator/rgb_high}
+## run 10 ms
+## close_vcd
+## run all
+PASS tb_tone_generator: all 15 note periods at 50 MHz, mute, invalid note, restart and reset
+$finish called at time : 94999274 ns : File "Z:/tb/tb_tone_generator.sv" Line 91
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:41:16 2026...

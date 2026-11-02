@@ -1,0 +1,37 @@
+
+****** xsim v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_peripherals/xsim_script.tcl
+# xsim {tb_peripherals} -autoloadwcfg -tclbatch {run.tcl}
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source run.tcl
+## open_vcd waveform.vcd
+## if {[llength [get_objects -quiet /tb_peripherals/rst_n]] > 0} {log_vcd /tb_peripherals/rst_n}
+## if {[llength [get_objects -quiet /tb_peripherals/reset_n]] > 0} {log_vcd /tb_peripherals/reset_n}
+## if {[llength [get_objects -quiet /tb_peripherals/async_rst_n]] > 0} {log_vcd /tb_peripherals/async_rst_n}
+## if {[llength [get_objects -quiet /tb_peripherals/synced_rst_n]] > 0} {log_vcd /tb_peripherals/synced_rst_n}
+## if {[llength [get_objects -quiet /tb_peripherals/key_n]] > 0} {log_vcd /tb_peripherals/key_n}
+## if {[llength [get_objects -quiet /tb_peripherals/restart]] > 0} {log_vcd /tb_peripherals/restart}
+## if {[llength [get_objects -quiet /tb_peripherals/press]] > 0} {log_vcd /tb_peripherals/press}
+## if {[llength [get_objects -quiet /tb_peripherals/track]] > 0} {log_vcd /tb_peripherals/track}
+## if {[llength [get_objects -quiet /tb_peripherals/note]] > 0} {log_vcd /tb_peripherals/note}
+## if {[llength [get_objects -quiet /tb_peripherals/gate]] > 0} {log_vcd /tb_peripherals/gate}
+## if {[llength [get_objects -quiet /tb_peripherals/step_index]] > 0} {log_vcd /tb_peripherals/step_index}
+## if {[llength [get_objects -quiet /tb_peripherals/loop_pulse]] > 0} {log_vcd /tb_peripherals/loop_pulse}
+## if {[llength [get_objects -quiet /tb_peripherals/beep]] > 0} {log_vcd /tb_peripherals/beep}
+## if {[llength [get_objects -quiet /tb_peripherals/digits]] > 0} {log_vcd /tb_peripherals/digits}
+## if {[llength [get_objects -quiet /tb_peripherals/seg_n]] > 0} {log_vcd /tb_peripherals/seg_n}
+## if {[llength [get_objects -quiet /tb_peripherals/digit_en]] > 0} {log_vcd /tb_peripherals/digit_en}
+## if {[llength [get_objects -quiet /tb_peripherals/rgb]] > 0} {log_vcd /tb_peripherals/rgb}
+## if {[llength [get_objects -quiet /tb_peripherals/rgb_low]] > 0} {log_vcd /tb_peripherals/rgb_low}
+## if {[llength [get_objects -quiet /tb_peripherals/rgb_high]] > 0} {log_vcd /tb_peripherals/rgb_high}
+## run all
+PASS tb_peripherals: reset synchronizer, key bounce/hold/rearm, all BCD codes, scan blanking and RGB PWM
+$finish called at time : 28679 ns : File "Z:/tb/tb_peripherals.sv" Line 180
+## close_vcd
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 21:41:04 2026...
