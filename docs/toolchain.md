@@ -67,11 +67,9 @@ TD 6.2.168116 完成综合、布局布线和 bitstream 生成后的结果如下�
 
 ## 下载与回读状态
 
-此前工具识别过 EG4X20，混色版 SRAM 下载进度到达 100%。完整回读曾缺少 mask，现已补齐同版 `.bmk`，但随后回读因 USB 读错中断。此次 Flash 尝试仍报 `Unknown cable`，器件ID读取报 USB open error，未输出 `FLASH_PROGRAM_BEGIN`，没有发送擦写命令，固化未完成。
+2026 年 12 月 22 日，正式版本已完成 Flash 写入、校验、重载和随后独立的状态检查。用户确认断电再上电后自动显示 0323。11 月的 Unknown cable 和 USB open error 仍保留为排障历史。[原始结果摘录与版本对应](evidence/hardware/flash-validation-2026-12-22.md)
 
-管理员设备重启曾返回 3010，要求重启电脑；系统最近启动时间仍为 2026-11-02 23:26:42，该要求尚未满足。此前低位选版本的官方 SVF 通过 IDCODE/DONE 检查，这项证据只属于旧版本。数字显示正常及 M12 不亮的结论来自用户观察；混色、声音和 10 s 时长仍无完整实板验收。
-
-用户完成系统重启并恢复下载器后，在仓库根目录使用以下命令。先确认状态能识别 EG4X20，再执行 Flash：
+更换配置版本时，在仓库根目录先核对目标器件，再执行 Flash。仅需查看板上当前状态时，运行 `Status` 即可。
 
 ```powershell
 .\tools\program_board.ps1 -Operation Flash -CheckOnly
