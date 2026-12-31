@@ -1,6 +1,6 @@
 # 2026-12-22 实板固化与断电启动记录
 
-对象为 EG4X20BG256 开发板，代码基线为 [284966f](https://github.com/Pavel-Embeded/2025-/commit/284966f9d23738344ac52fe6f8d7a7ab214a69c1)。本次使用的 [student_music_top.bit](../../../release/student_music_top.bit) 和 [student_music_top.bmk](../../../release/student_music_top.bmk) 与仓库发布清单的两个 SHA-256 一致。
+对象为 EG4X20BG256 开发板，代码基线为 [284966f](https://github.com/Pavel-Embeded/upc-fpga-music-player/commit/284966f9d23738344ac52fe6f8d7a7ab214a69c1)。本次使用的 [student_music_top.bit](../../../release/student_music_top.bit) 和 [student_music_top.bmk](../../../release/student_music_top.bmk) 与仓库发布清单的两个 SHA-256 一致。
 
 | 项目 | 当次工具日志或观察 | 结果 |
 | --- | --- | --- |
